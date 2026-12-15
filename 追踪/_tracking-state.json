@@ -1,0 +1,534 @@
+{
+  "book_title": "大明诡案录：判官簿专翻铁案",
+  "characters": {
+    "周德海": {
+      "abilities_resources": [
+        "数十年古代验尸老手艺",
+        "十二根纯银验尸银针",
+        "验尸木箱"
+      ],
+      "goal": "随苏珩去通州停尸棚重验十二具无头尸",
+      "identity": "西郊义庄老仵作（六十出头，原顺天府仵作）",
+      "knowledge": [
+        "船底桐油暗舱藏过长芦私盐"
+      ],
+      "location": "通州·张家湾官码头幽灵漕船甲板",
+      "open_threads": [
+        "验十二具无头尸",
+        "当年因拒改尸格被发配义庄的旧怨（F003）"
+      ],
+      "relationships": [
+        "苏珩（过命忘年交）"
+      ],
+      "state": "左臂缠纱布但已能麻利使铁撬杠，刚舌尝结晶坐实长芦私盐"
+    },
+    "徐秉文": {
+      "abilities_resources": [
+        "大理寺左寺复核签押权"
+      ],
+      "goal": "保住刚到手的大功，别再卷进通州漕帮浑水",
+      "identity": "大理寺左寺丞（正六品，穿青色鹭鸶补子官袍）",
+      "knowledge": [
+        "顺天府急送通州十二具无头尸案卷宗催七日复核"
+      ],
+      "location": "京城·大理寺",
+      "open_threads": [
+        "待苏珩赴通州核验回禀"
+      ],
+      "relationships": [
+        "苏珩（得力干将）"
+      ],
+      "state": "把烫手山芋塞给苏珩后暗自捏汗"
+    },
+    "沈秋棠": {
+      "abilities_resources": [
+        "松云斋百年基业与鉴墨鉴纸眼力",
+        "锁在暗库的原账本",
+        "京城勋贵内宅采买人脉"
+      ],
+      "goal": "守住亡夫留下的墨庄基业、防族亲吃绝户并避开勋贵灭口",
+      "identity": "京城琉璃厂百年墨庄松云斋守业寡母（二十四岁）",
+      "knowledge": [
+        "陈安案牵扯镇远侯府庶子顾承明秋闱替考灭口"
+      ],
+      "location": "京城·琉璃厂松云斋后堂",
+      "open_threads": [
+        "静待明日午时三法司会审结果，已留原账暗库后手"
+      ],
+      "relationships": [
+        "苏珩（初遇，以抄页下注结成隐秘同盟）"
+      ],
+      "state": "清醒冷静，听从苏珩提醒准备锁门增雇护院"
+    },
+    "苏珩": {
+      "abilities_resources": [
+        "《因果判官簿》（第二案剩六日余）",
+        "【大明洗冤微痕专精】",
+        "【第一缕护身文气】",
+        "两枚漕帮水波暗钱与长芦私盐证物",
+        "现银约十七两零六十文"
+      ],
+      "goal": "立刻前往通州停尸棚验明十二具无头尸，进一步击穿顺天府伪案",
+      "identity": "大理寺从九品司务（着绿色练雀补子官袍，穿前为现代法医痕迹专家）",
+      "knowledge": [
+        "幽灵漕船暗舱藏过长芦私盐且与林致远案同属漕帮水波暗钱",
+        "注意到码头暗处左颊带疤、虎口有茧的神秘汉子（尚不知叫雷豹）"
+      ],
+      "location": "通州·张家湾官码头幽灵漕船甲板",
+      "open_threads": [
+        "验十二具无头尸",
+        "提审替罪水匪",
+        "七日倒计时（至九月二十六子时）"
+      ],
+      "relationships": [
+        "周德海（默契搭档）",
+        "钱通（公开交锋的油滑对手）",
+        "谢骁（互探筹码通道）",
+        "沈秋棠（隐秘同盟）"
+      ],
+      "state": "沉着凌厉，刚从船底暗舱刮出私盐与同款漕帮水波暗钱"
+    },
+    "谢骁": {
+      "abilities_resources": [
+        "锦衣卫北镇抚司情报网与镇远侯府密档"
+      ],
+      "goal": "暗中盯紧通州运河动向，看苏珩如何破开镇远侯府与漕帮的私盐大账",
+      "identity": "锦衣卫北镇抚司千户（正五品武官，着飞鱼服佩绣春刀）",
+      "knowledge": [
+        "苏珩手里握有从林致远遗物搜出的通州漕帮水波暗钱"
+      ],
+      "location": "京城·锦衣卫北镇抚司",
+      "open_threads": [
+        "通州运河后续暗中联动"
+      ],
+      "relationships": [
+        "苏珩（互相试探、初递风声的危险合作对象）"
+      ],
+      "state": "收起轻视，已与苏珩建立互探筹码的默契"
+    },
+    "钱通": {
+      "abilities_resources": [
+        "顺天府推官官威与通州衙役",
+        "镇远侯府与漕帮靠山"
+      ],
+      "goal": "稳住苏珩并暗中通知漕帮处理大狱水匪与后续灭口",
+      "identity": "顺天府正七品推官（穿青色鸂鶒补子官袍）",
+      "knowledge": [
+        "苏珩已发现双底暗舱、长芦私盐与漕帮暗钱"
+      ],
+      "location": "通州·张家湾官码头幽灵漕船甲板",
+      "open_threads": [
+        "被迫带苏珩去停尸棚验尸"
+      ],
+      "relationships": [
+        "苏珩（极度忌惮的对手）",
+        "雷豹（暗中递眼色联络）"
+      ],
+      "state": "面如土色、冷汗直流，接风酒敷衍彻底失败"
+    },
+    "雷豹": {
+      "abilities_resources": [
+        "通州漕帮死士与淬毒机括手弩"
+      ],
+      "goal": "将苏珩撬开暗舱发现私盐与暗钱的消息速报何镇江并部署应对",
+      "identity": "通州漕帮副舵主（左颊刀疤，右手虎口厚茧）",
+      "knowledge": [
+        "苏珩刚登船便撬开了桐油暗舱"
+      ],
+      "location": "离开张家湾码头茶棚钻入巷中报信",
+      "open_threads": [
+        "准备通州大狱灭口与驿馆夜袭"
+      ],
+      "relationships": [
+        "钱通（暗中勾结）",
+        "何镇江（顶头大当家）"
+      ],
+      "state": "凶悍警觉，已接钱通眼色行动"
+    },
+    "顾承钧": {
+      "abilities_resources": [
+        "镇远侯府财势",
+        "顺天府推官与通州漕帮暗线"
+      ],
+      "goal": "借顺天府通州水匪案将苏珩支到京城外，借漕帮之手沉江灭口",
+      "identity": "镇远侯府世子，京城实权勋贵子弟",
+      "knowledge": [
+        "苏珩升任从九品司务，已接手通州无头尸案卷宗"
+      ],
+      "location": "京城·镇远侯府书房",
+      "open_threads": [
+        "通州张家湾运河截杀计划"
+      ],
+      "relationships": [
+        "苏珩（必除之隐患）"
+      ],
+      "state": "冷静狠辣，自以为已布下天衣无缝的运河杀局"
+    }
+  },
+  "context": {
+    "active_character_names": [
+      "苏珩",
+      "周德海",
+      "徐秉文",
+      "顾承钧",
+      "谢骁",
+      "沈秋棠",
+      "钱通",
+      "雷豹"
+    ],
+    "continuity_risks": [
+      "苏珩已升从九品大理寺司务（着绿色练雀补子官袍），现存碎银约十七两零六十文，身怀【大明洗冤微痕专精】、【第一缕护身文气】与两枚漕帮水波暗钱及长芦私盐结晶证物",
+      "判官簿第二案《通州水匪劫船案》七日倒计时已启动（九月十九日子时至九月二十六日子时）"
+    ],
+    "long_term_constraints": [
+      "朝代为架空明中叶景宁年间，三法司、锦衣卫、东厂、科举、漕运全按大明实制",
+      "因果判官簿只标物理红线矛盾点，绝不直接透露凶手姓名或作案全过程",
+      "反派按真实私心反制不降智，官职升迁克制（第一卷最远升至从九品司务）",
+      "物价刻度：1两=10钱=1000文，无品书吏月俸米1石碎银8钱"
+    ],
+    "next_chapter_commitments": [
+      "第12章：通州停尸棚验明十二具无头尸十指墨茧、算盘磨痕、布鞋鞋底、衣领迷烟灰与平齐断颈刀口，撕碎钱通船夫假卷宗，苏珩亮腰牌直指通州大狱提审替罪水匪"
+    ],
+    "position": {
+      "scene": "通州·张家湾官码头幽灵漕船甲板",
+      "story_time": "大明景宁七年九月二十日午时中",
+      "volume": "第一卷",
+      "volume_start_chapter": 1
+    },
+    "recent_chapters": [
+      {
+        "chapter": 9,
+        "summary": "判官簿结算赐苏珩【大明洗冤微痕专精】与【第一缕护身文气】；陈安磕头辞别回乡；三日后圣旨下达，冯奎秋后问斩、顾承明与顾福斩监候、镇远侯府罚俸三年，苏珩破格补授从九品大理寺司务、换九品绿袍领二十两赏银；苏珩分利谢徐秉文、沈秋棠与老周后，傍晚城南小酒馆迎来锦衣卫千户谢骁首次正面压刀穗敲打。"
+      },
+      {
+        "chapter": 10,
+        "summary": "酒馆中苏珩拍出通州漕帮水波暗钱（F002）反探谢骁虚实，换来顺天府“通州十二具无头尸水匪劫船案”风声；顾承钧在侯府复盘定计借顺天府将此案甩给苏珩欲在运河灭口；次日九月十九日夜，苏珩翻开徐秉文递来的红印卷宗，判官簿再启七日倒计时，标出空船吃水过深与无头尸生墨茧算盘磨痕两大死穴，苏珩决定明早叫上老周出朝阳门赴通州张家湾。"
+      },
+      {
+        "chapter": 11,
+        "summary": "苏珩携周德海出朝阳门四十里抵通州张家湾码头，拒掉正七品顺天府推官钱通的接风酒直接登船；竹竿测出空船吃水四尺二寸，凭微痕专精撬开桐油双底暗舱，虽私盐已被连夜搬空只留压舱青石，仍从板缝刮出长芦私盐结晶与同款漕帮水波暗钱（收F002）；钱通慌乱向码头疤面汉子（雷豹）使眼色，苏珩转身直指停尸棚要求验十二具无头尸。"
+      }
+    ]
+  },
+  "foreshadow": {
+    "F001": {
+      "id": "F001",
+      "importance": "高",
+      "planned_resolution_chapter": 8,
+      "planted_chapter": 1,
+      "status": "已回收",
+      "summary": "死者林致远指甲缝天青官窑碎瓷与冰片御松烟徽墨经松云斋原账与顾福供词彻底坐实，指向镇远侯府书房灭口",
+      "updated_chapter": 8
+    },
+    "F002": {
+      "id": "F002",
+      "importance": "高",
+      "planned_resolution_chapter": 11,
+      "planted_chapter": 4,
+      "status": "已回收",
+      "summary": "幽灵漕船底舱桐油暗格缝隙中夹出与林致远书箱一模一样的漕帮水波暗钱，彻底串联科举灭口案与通州私盐漕船案",
+      "updated_chapter": 11
+    },
+    "F003": {
+      "id": "F003",
+      "importance": "中",
+      "planned_resolution_chapter": 35,
+      "planted_chapter": 1,
+      "status": "已埋",
+      "summary": "老仵作周德海当年因在顺天府拒改溺毙尸格被发配西郊义庄的旧怨",
+      "updated_chapter": 1
+    },
+    "F004": {
+      "id": "F004",
+      "importance": "高",
+      "planned_resolution_chapter": 44,
+      "planted_chapter": 3,
+      "status": "已埋",
+      "summary": "锦衣卫北镇抚司千户谢骁在镇远侯府密档末页朱笔写下“苏珩”二字，开始暗中观望",
+      "updated_chapter": 3
+    }
+  },
+  "imported_through_chapter": 0,
+  "last_committed_chapter": 11,
+  "schema_version": 4,
+  "state_revision": 14,
+  "timeline": {
+    "E001": {
+      "characters": [
+        "苏珩"
+      ],
+      "first_recorded_chapter": 1,
+      "id": "E001",
+      "objective_fact": "陈安红印卷宗在大理寺架阁库渗血激活因果判官簿，标出死亡时辰与勒痕两处物理矛盾并限三日翻案",
+      "reader_knowledge": "仅苏珩知晓判官簿存在与三日索命契约",
+      "reveal_chapter": 1,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十二日子时三刻",
+      "updated_chapter": 1
+    },
+    "E002": {
+      "characters": [
+        "苏珩",
+        "周德海"
+      ],
+      "first_recorded_chapter": 1,
+      "id": "E002",
+      "objective_fact": "苏珩与周德海在西郊义庄开棺验出细丝绞杀与指甲缝青瓷徽墨，随即被刑部差役踹门围堵",
+      "reader_knowledge": "凶手非陈安且牵涉京城勋贵，苏珩正面临刑部差役当场拿问",
+      "reveal_chapter": 1,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十三日黎明前",
+      "updated_chapter": 1
+    },
+    "E003": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "徐秉文",
+        "冯奎"
+      ],
+      "first_recorded_chapter": 2,
+      "id": "E003",
+      "objective_fact": "苏珩凭大理寺勘合逼刑部张差头签交接单脱身，查清九月初八申时末林致远当砚赴约、戌时末被抬尸回客栈，巳时回衙遭冯奎下发南牢借调公文",
+      "reader_knowledge": "完整死亡与移尸时间线已坐实，苏珩面临明早卯时入南牢必死的绝境",
+      "reveal_chapter": 2,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十三日黎明至上午",
+      "updated_chapter": 2
+    },
+    "E004": {
+      "characters": [
+        "苏珩",
+        "徐秉文",
+        "冯奎",
+        "顾承钧",
+        "谢骁"
+      ],
+      "first_recorded_chapter": 3,
+      "id": "E004",
+      "objective_fact": "苏珩说动徐秉文连夜递折；次日大理寺公堂拆穿麻绳勒痕与伙计伪证，大理寺卿拍板暂缓秋决、定九月十五日午时三法司会审；顾承钧下令烧当铺灭口，谢骁记名建档",
+      "reader_knowledge": "秋决暂缓但九月十五子时索命倒计时仅剩最后一天，顾承钧已启动毁证灭口，谢骁入场观望",
+      "reveal_chapter": 3,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十三日戌时至九月十四日辰时",
+      "updated_chapter": 3
+    },
+    "E005": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "沈秋棠"
+      ],
+      "first_recorded_chapter": 4,
+      "id": "E005",
+      "objective_fact": "苏珩与周德海在死者书箱夹层发现漕帮水波暗钱；周德海独自回西郊义庄守尸；苏珩在琉璃厂松云斋从沈秋棠处查明冰片御松烟八月初五卖给镇远侯府庶子顾承明且对方寻秋闱代笔；城西福顺当铺突遭纵火",
+      "reader_knowledge": "科举替考灭口链彻底坐实指向镇远侯府庶子顾承明，当铺已被烧毁，老周身陷义庄险境",
+      "reveal_chapter": 4,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十四日晌午至未时",
+      "updated_chapter": 4
+    },
+    "E006": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "徐秉文"
+      ],
+      "first_recorded_chapter": 5,
+      "id": "E006",
+      "objective_fact": "福顺当铺被泼猛火油烧毁、掌柜遇害；苏珩拉西城兵马司副指挥救下西郊义庄的老周并将林致远棺木移送大理寺；当晚苏珩设假账局诱使义庄黑衣头目三更潜入东厢，被五城兵马司与都察院赵御史当场围堵",
+      "reader_knowledge": "黑衣头目已落入东厢死局正摸向短刀，生擒与反扑一触即发",
+      "reveal_chapter": 5,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十四日申时至深夜三更",
+      "updated_chapter": 5
+    },
+    "E007": {
+      "characters": [
+        "苏珩",
+        "徐秉文",
+        "冯奎",
+        "顾承钧",
+        "谢骁"
+      ],
+      "first_recorded_chapter": 6,
+      "id": "E007",
+      "objective_fact": "东厢生擒镇远侯府大管事顾福并搜出刑部桑皮纸草图；顾承钧深夜定计切割顾承明并令冯奎反咬苏珩；九月十五日午时正三法司联合会审开堂，刑部抢先发难被苏珩一句反问逼停",
+      "reader_knowledge": "距离九月十五子时索命仅剩最后六个时辰，三法司会审正面对决打响",
+      "reveal_chapter": 6,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十四日三更至九月十五日午时正",
+      "updated_chapter": 6
+    },
+    "E008": {
+      "characters": [
+        "苏珩",
+        "徐秉文",
+        "周德海",
+        "冯奎",
+        "谢骁"
+      ],
+      "first_recorded_chapter": 7,
+      "id": "E008",
+      "objective_fact": "三法司会审大堂上，徐秉文背书勘合；周德海用热醋葱白验出死囚陈安肋下暗伤令其翻供；苏珩以双层尸斑坐实移尸，当众亮出林致远指甲缝天青官窑碎瓷与松烟徽墨直指顾承明",
+      "reader_knowledge": "刑部铁案已彻底崩盘，顾承明脸色惨白，下一章将进入最终对质与反水收网",
+      "reveal_chapter": 7,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十五日午时中",
+      "updated_chapter": 7
+    },
+    "E009": {
+      "characters": [
+        "苏珩",
+        "冯奎",
+        "谢骁"
+      ],
+      "first_recorded_chapter": 8,
+      "id": "E009",
+      "objective_fact": "三法司联合会审尘埃落定：陈安无罪当堂开释，刑部郎中冯奎革职下狱候斩，顾承明与顾福收监定罪，镇远侯府管教不严奏请圣裁；判官簿首案因果清算完毕",
+      "reader_knowledge": "三日索命死局彻底解除，首案奖励待领，谢骁正式盯上苏珩",
+      "reveal_chapter": 8,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十五日未时初",
+      "updated_chapter": 8
+    },
+    "E010": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "徐秉文",
+        "谢骁"
+      ],
+      "first_recorded_chapter": 9,
+      "id": "E010",
+      "objective_fact": "判官簿结算首案赐微痕专精与护身文气；九月十八日圣旨定罪冯奎顾承明，苏珩破格升从九品大理寺司务；傍晚谢骁在城南小酒馆首次正面敲打苏珩",
+      "reader_knowledge": "苏珩正式入品并获首项专精与保命文气，但镇远侯府余波未了，锦衣卫千户已当面施压",
+      "reveal_chapter": 9,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十五日至九月十八日傍晚",
+      "updated_chapter": 9
+    },
+    "E011": {
+      "characters": [
+        "苏珩",
+        "谢骁",
+        "顾承钧",
+        "徐秉文"
+      ],
+      "first_recorded_chapter": 10,
+      "id": "E011",
+      "objective_fact": "苏珩以漕帮暗钱试探谢骁获知通州无头尸案；顾承钧借顺天府将案卷急送大理寺欲诱杀苏珩于运河；九月十九日子夜《通州水匪劫船案》渗血激活判官簿七日倒计时（至九月二十六子时），标出吃水过深与账房手茧两大破绽",
+      "reader_knowledge": "第一段剧情圆满收官，第二段剧情《幽灵漕船》正式拉开大幕，苏珩明早携老周出京赴通州张家湾",
+      "reveal_chapter": 10,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月十八日傍晚至九月十九日深夜",
+      "updated_chapter": 10
+    },
+    "E012": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "钱通",
+        "雷豹"
+      ],
+      "first_recorded_chapter": 11,
+      "id": "E012",
+      "objective_fact": "苏珩与周德海抵通州张家湾码头，当众测出幽灵漕船空船吃水四尺二寸、撬开桐油双底暗舱刮出长芦私盐结晶与漕帮水波暗钱；钱通暗向雷豹递眼色",
+      "reader_knowledge": "船底暗舱私盐与科举案彻底勾连，下一章将赴通州停尸棚检验十二具无头尸",
+      "reveal_chapter": 11,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年九月二十日午时",
+      "updated_chapter": 11
+    }
+  },
+  "wordcount_records": {
+    "1": {
+      "actual": 2465,
+      "body_sha256": "a8950559358086794adcc017899a73bdffba3e549711b61de8ceb5b09944addf",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "borderline",
+      "target": 2200
+    },
+    "2": {
+      "actual": 2420,
+      "body_sha256": "dae7e99b9dfbceeef1095858abd5fee9d6b20b82ba5b2915c52493665310e40d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "3": {
+      "actual": 2398,
+      "body_sha256": "facf326563ce4f84a74c6cbf12e634003f6bf57ce434c8402b1f332e96b14394",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "4": {
+      "actual": 2365,
+      "body_sha256": "495be11e7e8bf1469568c5f60d2c12f8630c95200e813a77cc18b2bb6867f702",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "5": {
+      "actual": 2199,
+      "body_sha256": "b2a7e5a5ac4b316a71af3c3bde305e6932d07f78a7c3ea8018117b2df490b918",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "6": {
+      "actual": 2226,
+      "body_sha256": "377895203d02ef6999e67dcaa5c25a9df5f187c131492444e29f3298d2eb36b3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "7": {
+      "actual": 2125,
+      "body_sha256": "b6164c92fbe7c7b81254ce61e0b7b8b7f732c3f2af5848e1f887469ffa7c3f9f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "8": {
+      "actual": 2242,
+      "body_sha256": "46d91cc0edd8120a959fca8e63a44da57971c2b4e10eb9b73ca36b80c1b2012f",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "9": {
+      "actual": 2039,
+      "body_sha256": "0a24a8a4600ca9d0d7f41ad3eb12d652ebee816aba0f4c8a6f6e113966bc1463",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "10": {
+      "actual": 2124,
+      "body_sha256": "0d99f82aa52a119d7ff9fcdcd008bf532ed174ab01470998122d1ad74ddf718e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "11": {
+      "actual": 1963,
+      "body_sha256": "8f56f51fd063453c890c0c3a1f247d4870361ec2d4162a437647f08e1131dbb2",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    }
+  }
+}
