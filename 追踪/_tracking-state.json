@@ -309,7 +309,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 21,
   "schema_version": 4,
-  "state_revision": 30,
+  "state_revision": 41,
   "timeline": {
     "E001": {
       "characters": [
@@ -347,7 +347,7 @@
       ],
       "first_recorded_chapter": 2,
       "id": "E003",
-      "objective_fact": "苏珩凭大理寺勘合逼刑部张差头签交接单脱身，查清九月初八申时末林致远当砚赴约、戌时末被抬尸回客栈，巳时回衙遭冯奎下发南牢借调公文",
+      "objective_fact": "苏珩凭大理寺勘合逼刑部张差头签交接单脱身，查清九月初八申时末林致远当砚赴约、亥时末被抬尸回客栈，巳时回衙遭冯奎下发南牢借调公文",
       "reader_knowledge": "完整死亡与移尸时间线已坐实，苏珩面临明早卯时入南牢必死的绝境",
       "reveal_chapter": 2,
       "reveal_status": "已揭示",
@@ -655,16 +655,16 @@
   },
   "wordcount_records": {
     "1": {
-      "actual": 2465,
-      "body_sha256": "a8950559358086794adcc017899a73bdffba3e549711b61de8ceb5b09944addf",
+      "actual": 2466,
+      "body_sha256": "392f3f993b44e358c0b2009d0072e18a5d233ca8f201177485f42eea45f4b57d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
       "target": 2200
     },
     "2": {
-      "actual": 2420,
-      "body_sha256": "dae7e99b9dfbceeef1095858abd5fee9d6b20b82ba5b2915c52493665310e40d",
+      "actual": 2419,
+      "body_sha256": "de460fd811d0418cf97d50fac29f20f5e8d1d7f4c3e74198d47473158c85b5f9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -672,7 +672,7 @@
     },
     "3": {
       "actual": 2398,
-      "body_sha256": "facf326563ce4f84a74c6cbf12e634003f6bf57ce434c8402b1f332e96b14394",
+      "body_sha256": "1c7936d5037e576238adc83c1b7c1248959fb64ee046518dc166d62a7a8c65b2",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -680,55 +680,55 @@
     },
     "4": {
       "actual": 2365,
-      "body_sha256": "495be11e7e8bf1469568c5f60d2c12f8630c95200e813a77cc18b2bb6867f702",
+      "body_sha256": "322da30ef90867b6a56004ecdf4c524317d4a7af1b03fb0825cba032844ce952",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "5": {
-      "actual": 2199,
-      "body_sha256": "b2a7e5a5ac4b316a71af3c3bde305e6932d07f78a7c3ea8018117b2df490b918",
+      "actual": 2197,
+      "body_sha256": "d5e7812b07b775458d3d71e7b6b772affa1dfc285c6f27fee4e3b20076f7e299",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "6": {
-      "actual": 2226,
-      "body_sha256": "377895203d02ef6999e67dcaa5c25a9df5f187c131492444e29f3298d2eb36b3",
+      "actual": 2242,
+      "body_sha256": "2a66a8acddb711be1e691847e2cc1206ca44a090e8cbf04d7b08b5ba478ba3a8",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "7": {
-      "actual": 2125,
-      "body_sha256": "b6164c92fbe7c7b81254ce61e0b7b8b7f732c3f2af5848e1f887469ffa7c3f9f",
+      "actual": 2157,
+      "body_sha256": "ec6bb46659f09a203e3824bd8b82da29ab3d43596907f7c52f0753a5fdc78c9b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "8": {
-      "actual": 2242,
-      "body_sha256": "46d91cc0edd8120a959fca8e63a44da57971c2b4e10eb9b73ca36b80c1b2012f",
+      "actual": 2337,
+      "body_sha256": "4909530c0f97f370df76818815ce5882fce7672e99caa7a637b103b34060f8e9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "9": {
-      "actual": 2039,
-      "body_sha256": "0a24a8a4600ca9d0d7f41ad3eb12d652ebee816aba0f4c8a6f6e113966bc1463",
+      "actual": 2038,
+      "body_sha256": "3722c5069e0639280c5828ded6928489e737839e1f80551a4adb5a1c26c11427",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "10": {
-      "actual": 2124,
-      "body_sha256": "0d99f82aa52a119d7ff9fcdcd008bf532ed174ab01470998122d1ad74ddf718e",
+      "actual": 2165,
+      "body_sha256": "c17f0ff2bf2155de85496729ef26b7226419201d3f99b900c41386891934949c",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -736,7 +736,7 @@
     },
     "11": {
       "actual": 1963,
-      "body_sha256": "8f56f51fd063453c890c0c3a1f247d4870361ec2d4162a437647f08e1131dbb2",
+      "body_sha256": "787dccf5cac738018746085d968d86649b98151e0246f7b029d3aefdfb242c14",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
