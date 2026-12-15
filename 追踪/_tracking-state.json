@@ -108,16 +108,16 @@
       "goal": "九月二十四夜率锦衣卫封死运河水路与东郊废砖窑后门，夺取三年私盐真总账递交圣前扳倒镇远侯世子顾承钧",
       "identity": "锦衣卫北镇抚司千户（正五品武官，微服玄色武生直裰佩黑鞘绣春刀）",
       "knowledge": [
-        "已从苏珩处掌握六条丙字号暗舱船号、假盐引破绽与十二无头账房身份，知苏珩隐瞒了鉴纸行家来历但未深究"
+        "已从苏珩处掌握六条丙字号暗舱船号、假盐引破绽与十二无头账房身份，正待九月二十四亥时三刻石闸口水陆夹击"
       ],
-      "location": "通州运河望江楼二层东雅间",
+      "location": "通州运河暗桩据点（筹备水路封江）",
       "open_threads": [
         "九月二十四亥时三刻石闸口截船抄仓（F010）"
       ],
       "relationships": [
         "苏珩（互相递刀、互留后手的危险合作同盟）"
       ],
-      "state": "与苏珩正式敲定各取所需的石闸口水陆夹击之约，收起轻视"
+      "state": "离开望江楼转入运河暗桩据点，暗中调集北镇抚司快船与精锐校尉筹备九月二十四夜水路封江"
     },
     "钱通": {
       "abilities_resources": [
@@ -219,7 +219,7 @@
       },
       {
         "chapter": 21,
-        "summary": "九月二十二日出望江楼，苏珩凭河泥草鞋与虎口刀茧识破卖伞暗哨，与老周当街演戏喂出“畏难返京”假料；当夜翻墙暗入通州左卫，以大理寺协同缉捕勘合与兵部头功担保说动百户调拨三十精锐九月二十四夜伏守石闸口；次日驿馆门前花二钱定金高调雇车、当场点破州衙暗探放走坐实假象，骗过钱通与何镇江，戌时独提风灯入卫所铁牢审雷豹。"
+        "summary": "九月二十二日出望江楼，苏珩凭河泥草鞋与虎口刀茧识破卖伞暗哨，与老周当街演戏喂出“畏难返京”假料；当夜翻墙暗入通州左卫，以大理寺堂印空白复核协查勘合与兵部头功担保说动百户调拨三十精锐九月二十四夜伏守石闸口；次日驿馆门前花二钱定金高调雇车、点破州衙暗探放走坐实假象，骗过钱通与何镇江，戌时独提风灯入铁牢审雷豹。"
       }
     ]
   },
@@ -309,7 +309,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 21,
   "schema_version": 4,
-  "state_revision": 25,
+  "state_revision": 30,
   "timeline": {
     "E001": {
       "characters": [
@@ -638,13 +638,14 @@
       "characters": [
         "苏珩",
         "周德海",
+        "谢骁",
         "钱通",
         "雷豹",
         "何镇江"
       ],
       "first_recorded_chapter": 21,
       "id": "E022",
-      "objective_fact": "苏珩识破卖伞暗哨与州衙暗探连环反喂返京假消息麻痹钱通与何镇江，以大理寺协同缉捕勘合借调通州左卫三十名精锐弩手于九月二十四夜伏守石闸口，并于九月二十三日戌时入铁牢最后一次提审雷豹",
+      "objective_fact": "苏珩识破卖伞暗哨与州衙暗探连环反喂返京假消息麻痹钱通与何镇江，以大理寺堂印空白复核协查勘合借调通州左卫三十名精锐弩手于九月二十四夜伏守石闸口，并于九月二十三日戌时入铁牢最后一次提审雷豹",
       "reader_knowledge": "通州左卫伏兵已敲定、钱通与何镇江彻底中计，进入铁牢无刑讯攻心审雷豹",
       "reveal_chapter": 21,
       "reveal_status": "已揭示",
@@ -743,7 +744,7 @@
     },
     "12": {
       "actual": 1899,
-      "body_sha256": "f6df533320ff2b648c2c74739f57f863853df3fe7d36bf7adf7fa4644f3a3e4a",
+      "body_sha256": "961d730c7e2259592b86d6dc70ae6147f0462533c7c9be8d27ed5a52450d603f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
@@ -758,8 +759,8 @@
       "target": 2200
     },
     "14": {
-      "actual": 1979,
-      "body_sha256": "7f20325dbc376b11d04e8ad3c9c2e7f1f717c96d5b31bbbe30581b53203838b6",
+      "actual": 1980,
+      "body_sha256": "f7d97af11b7058196d1936be385f001a6880a41e27b11fb3e109bd9075bfcbc8",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -774,8 +775,8 @@
       "target": 2200
     },
     "16": {
-      "actual": 2444,
-      "body_sha256": "67badda330f733b5f68d0c8a0b434a8045f768902fe0b2197b8792ecefbbb280",
+      "actual": 2464,
+      "body_sha256": "c27f575ec1b8279ed303cc532945c20afd7ca26ca89c1f262b08dba792c16028",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -806,16 +807,16 @@
       "target": 2200
     },
     "20": {
-      "actual": 2242,
-      "body_sha256": "0c9db505352ef3323eab2b920d36b84467bbbf521a736ea74af4e2802383ca56",
+      "actual": 2237,
+      "body_sha256": "b847940086400208f841b7bf2e9357437b9241d7715f632b8276e4a63be87993",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "21": {
-      "actual": 2302,
-      "body_sha256": "c02e13531e8c8745e8ba4204d2e1d461706461a876f953ab0fca5186d2022277",
+      "actual": 2360,
+      "body_sha256": "7daa7e970ae0de695e436059cb89522220b6d40fdac6da696a6e75f0db6a53e3",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
