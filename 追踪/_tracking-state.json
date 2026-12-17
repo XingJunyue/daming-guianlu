@@ -477,7 +477,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 92,
   "schema_version": 4,
-  "state_revision": 180,
+  "state_revision": 181,
   "timeline": {
     "E001": {
       "characters": [
@@ -1815,8 +1815,8 @@
       ],
       "first_recorded_chapter": 83,
       "id": "E084",
-      "objective_fact": "秦淮河面火船撞碎孤舟，三名北镇抚司死桩阵亡；陈九奋力劈断铁锁拖苏珩泅渡至南岸芦苇荡，守备府暗卫放猎犬沿血迹疯狂追杀。",
-      "reader_knowledge": "读者已知孤舟全毁、三死桩牺牲，苏珩与陈九带伤陷南岸芦苇荡遭猎犬追捕",
+      "objective_fact": "秦淮河面火船撞碎孤舟，一名北镇抚司死桩顶偏火船中箭阵亡；陈九奋力劈断铁锁拖苏珩泅渡至南岸芦苇荡，守备府暗卫放猎犬沿血迹疯狂追杀。",
+      "reader_knowledge": "读者已知孤舟全毁、一名死桩牺牲，苏珩与陈九带伤陷南岸芦苇荡遭猎犬追捕",
       "reveal_chapter": 83,
       "reveal_status": "已揭示",
       "story_time": "景宁七年十一月初三日亥时",
@@ -2567,16 +2567,16 @@
       "target": 2200
     },
     "77": {
-      "actual": 2255,
-      "body_sha256": "676c2ae2f1c39eed3b98a013c5c443f9265fdda87d1d4b59fb48d68bd2a3b911",
+      "actual": 2275,
+      "body_sha256": "59712e122167c8b4c0dd71c2137d298537f69f5aa6e4df65b9c09c5ff08a6ba6",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "78": {
-      "actual": 2122,
-      "body_sha256": "d1373e8b74d08671459e6dff4de2676c462d3d2366bb17c59e7465e537d405c3",
+      "actual": 2189,
+      "body_sha256": "66405d9f93efbda17c3a91feb4dee5b22fd98207fb52d4f2d9e8563faf97ee16",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2592,7 +2592,7 @@
     },
     "80": {
       "actual": 2042,
-      "body_sha256": "ecf90afb361bf0a0369425ab375e0e15a03f721af949c02c3d1f4402b04c701a",
+      "body_sha256": "cd3b1dd0370d13e6d61a417dc57b4b23834c6916ec0653df21a9d9591d6a92e0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2608,7 +2608,7 @@
     },
     "82": {
       "actual": 2001,
-      "body_sha256": "51dd6e0d27da84df2811676e3e4bf27ee3d5923b62fce70727727ece7b0643b8",
+      "body_sha256": "5f23aa52b24ff352217370eb9142cc42fbccc2b04d16f243d011f690dacff292",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2616,7 +2616,7 @@
     },
     "83": {
       "actual": 2006,
-      "body_sha256": "af4a2f24c6dcceb4247af0bc250c892a7240c6a69a1647a2da934f3fa1b3e606",
+      "body_sha256": "d78bd7b6aa2acadbc63940c625175b5b6f5d7bfd63601f0202761669cd313aac",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2663,24 +2663,24 @@
       "target": 2200
     },
     "89": {
-      "actual": 2150,
-      "body_sha256": "0a17cba6360f08e855f8ab3d52d3327062aaf508533c441557a3071aed1d07ee",
+      "actual": 2160,
+      "body_sha256": "e73d3809877cb215d035750f94df3d3dcd9020b280b527518d12f4484953d52b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "90": {
-      "actual": 2309,
-      "body_sha256": "3eb775981d44d98841acb1e9f3110a51b4b4de04b0f631b3c5ded0b4702303c8",
+      "actual": 2313,
+      "body_sha256": "1da26cb214da1c2e3d52f54dd86282c3290438cfbdd1032103bb1653680b9449",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "91": {
-      "actual": 2428,
-      "body_sha256": "86804a126ae02dbb83e82ea2022adbc8fbc1229bc5c777acdb724a61d2a92cb1",
+      "actual": 2446,
+      "body_sha256": "2fb37f80e012a8bd8b359aec4883cf4683b29a7580183702c44e4cde9ded999d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
