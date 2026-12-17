@@ -23,22 +23,21 @@
     },
     "周德海": {
       "abilities_resources": [
-        "老榆木验尸箱",
-        "两坛扬州老酒与干果"
+        "老榆木验尸箱"
       ],
-      "goal": "背验尸木箱随苏珩闯留都南京查沉船巨案",
-      "identity": "六十出头的大理寺老仵作，苏珩搭档",
+      "goal": "协助苏珩三司公审验鞘验尸",
+      "identity": "大理寺老仵作",
       "knowledge": [
-        "仪凤门外二十四万两解京盐银主官船前日夜里触礁沉江"
+        "天子密谕已到"
       ],
-      "location": "瓜洲渡口以西长江江面官船上",
+      "location": "南京刑场（随苏珩赴仪凤门）",
       "open_threads": [
-        "南京仪凤门验沉船与溺尸"
+        "三司大堂公审"
       ],
       "relationships": [
-        "苏珩（生死搭档）"
+        "苏珩：生死与共"
       ],
-      "state": "刚收百姓所赠两坛扬州老酒，闻沉江消息大惊随即紧跟苏珩"
+      "state": "刑场获救，身带皮外伤却精神抖擞"
     },
     "周烈": {
       "abilities_resources": [
@@ -76,6 +75,24 @@
         "卫青山（留守照应）"
       ],
       "state": "一家三口平安，率上千真灶户送别苏珩"
+    },
+    "宋老舵": {
+      "abilities_resources": [
+        "宝船厂旧坞地形与造船经验"
+      ],
+      "goal": "护住幼孙平安，在公堂指证守备府凿船掉包",
+      "identity": "龙江宝船厂退休老船匠（目击证人）",
+      "knowledge": [
+        "亲眼目睹七号旧坞连夜熔铸假银与拔塞沉船"
+      ],
+      "location": "南京城南暗桩小院",
+      "open_threads": [
+        "公堂作证"
+      ],
+      "relationships": [
+        "苏珩：救命恩人"
+      ],
+      "state": "无畏权势当堂指证十月二十七日夜七号旧坞掉包与凿船全程"
     },
     "徐秉文": {
       "abilities_resources": [
@@ -120,54 +137,54 @@
     },
     "苏珩": {
       "abilities_resources": [
-        "大明洗冤微痕专精",
-        "笔迹纸墨鉴伪专精",
-        "微表情审讯专精",
-        "第三缕护身文气（满状态未耗）",
-        "“御前查案”乌金腰牌",
-        "谢骁云纹精铁鱼符",
-        "南京死桩青铜扁铃（夫子庙后街老陈记油纸伞铺敲三长两短）",
-        "F014《两淮二十四万两解京盐银过关勘合》",
+        "三大断案专精",
+        "护身文气：0（第86章耗尽）",
+        "天子双道密谕与虎符节制权",
+        "两块青铜范模",
+        "御前查案乌金腰牌",
+        "北镇抚司云纹精铁鱼符",
+        "F014龙江关过关勘合",
         "现银约一百三十一两七钱"
       ],
-      "goal": "赴留都南京彻查仪凤门外二十四万两解京盐银主官船“触礁沉江”悬案，借F014掀翻南京守备太监洗银巨网",
-      "identity": "大理寺从九品司务，持天子亲赐“御前查案”乌金腰牌钦差，因果判官簿持有者",
+      "goal": "乘胜追击截住高禄断尾后手，直扑守备府内库偏殿夹墙起出二十四万两真盐银与真账册，于初十子时前解除十日死限",
+      "identity": "大理寺从九品司务，持御前查案乌金腰牌钦差（奉密谕节制南京锦衣卫）",
       "knowledge": [
-        "前日夜里（十月二十八日夜）仪凤门外二十四万两盐银主官船“触礁沉江”，守备府与水师封江未捞出银子",
-        "南京夫子庙后街“老陈记油纸伞铺”藏谢骁死桩"
+        "高禄极可能嫁祸高福并已暗遣心腹回守备府销赃"
       ],
-      "location": "瓜洲渡口以西长江江面官船上（直扑留都南京）",
+      "location": "南京刑部大堂",
       "open_threads": [
-        "第二卷第二段《留都沉船录》",
-        "F014龙江关勘合与二十四万两沉银案"
+        "F014（预计第95章回收）",
+        "F015（京城幕后黑手与徽州灭门警告）",
+        "十日死限（至十一月初十日子时）",
+        "突查守备府内库偏殿夹墙起出二十四万两真盐银"
       ],
       "relationships": [
-        "周德海（随行赴宁搭档）",
-        "卫青山/周烈/孙有才（扬州后方策应）",
-        "谢骁/徐秉文/赵明诚/韩正/沈秋棠（京城后方）"
+        "周德海：堂上并肩",
+        "陈九：古刹养伤",
+        "高禄：垂死反扑",
+        "陆秉谦：彻底瘫软"
       ],
-      "state": "扬州篇大获全胜，第三缕护身文气满状态，闻沉江噩耗冷峻备战南京"
+      "state": "当堂劈鞘砸铅大获全胜，护身文气为0，距十一月初十日子时十日死限仅余约四个时辰"
     },
     "谢骁": {
       "abilities_resources": [
-        "北镇抚司精锐调动权",
-        "《镇远侯府私通东厂密档》",
-        "京城与江南暗桩网"
+        "北镇抚司缇骑",
+        "八百里暗驿",
+        "天子信任"
       ],
-      "goal": "留守京城盯紧东厂与朝堂动静，随时八百里加急支援江南",
+      "goal": "督促八百里加急密谕初九辰时前抵宁，并在京城死盯东厂异动",
       "identity": "锦衣卫北镇抚司千户（正五品武官）",
       "knowledge": [
-        "江南两淮为东厂二十年老窝，已授苏珩调动扬州、南京三条暗桩之权"
+        "苏珩在南京险死还生，已查明外银内铅与内库夹墙真银"
       ],
-      "location": "京城·永定门（留守京城）",
+      "location": "京城乾清宫 / 北镇抚司",
       "open_threads": [
-        "京城线暗中盯防东厂与司礼监"
+        "盯紧京城东厂幕后黑手（F015）"
       ],
       "relationships": [
-        "苏珩（生死盟友）",
-        "景宁帝（直属天子）"
+        "苏珩：生死同盟"
       ],
-      "state": "已将北镇抚司云纹精铁鱼符赠予苏珩，目送二人踏破晨雾南下"
+      "state": "成功夜奏面圣促发天子虎符密谕，紧盯京城东厂动向"
     },
     "赵御史": {
       "abilities_resources": [
@@ -189,6 +206,42 @@
       ],
       "state": "监抄井然有序，声望大振"
     },
+    "陆秉谦": {
+      "abilities_resources": [
+        "无（官位已失）"
+      ],
+      "goal": "保命求免夷族",
+      "identity": "南京户部右侍郎（正三品绯袍，即将革职拿问）",
+      "knowledge": [
+        "夹心假银与范模铁证如山，已无翻身可能"
+      ],
+      "location": "南京刑部大堂",
+      "open_threads": [
+        "画押认罪与抄家收监"
+      ],
+      "relationships": [
+        "高禄：同盟瓦解"
+      ],
+      "state": "当堂瘫软彻底崩溃，防线瓦解"
+    },
+    "陈九": {
+      "abilities_resources": [
+        "留都北镇抚司残余暗桩"
+      ],
+      "goal": "保命养伤，协助暗桩盯紧南京动向",
+      "identity": "北镇抚司留都死桩（独眼、左臂断伤）",
+      "knowledge": [
+        "两骑死桩已过滁州北上"
+      ],
+      "location": "南京城外古刹",
+      "open_threads": [
+        "养伤"
+      ],
+      "relationships": [
+        "苏珩：过命同盟"
+      ],
+      "state": "断臂重伤获救，暂脱离生命危险"
+    },
     "韩正": {
       "abilities_resources": [
         "刑部提牢司职权",
@@ -209,6 +262,25 @@
         "徐秉文（同饮旧识）"
       ],
       "state": "十月初八奉旨洗清十年屈辱升调离南牢，与周德海、苏珩、徐秉文痛饮烧刀子"
+    },
+    "高禄": {
+      "abilities_resources": [
+        "残余死士（回府善后中）"
+      ],
+      "goal": "弃高福断尾自保，保住徽州老家宗族不遭京城靠山灭门",
+      "identity": "南京守备太监（强弩之末）",
+      "knowledge": [
+        "绝不可吐出京城靠山半字"
+      ],
+      "location": "南京刑部大堂",
+      "open_threads": [
+        "嫁祸高福",
+        "守备府内库夹墙真盐银危机"
+      ],
+      "relationships": [
+        "京城东厂幕后大人物：受其“徽州灭门”胁迫（F015）"
+      ],
+      "state": "脸色灰败却目露毒辣，正欲推高福顶罪并寄望心腹抢先毁证"
     }
   },
   "context": {
@@ -222,14 +294,18 @@
       "韩正",
       "孙有才",
       "卫青山",
-      "周烈"
+      "周烈",
+      "高禄",
+      "陆秉谦",
+      "陈九",
+      "宋老舵"
     ],
     "continuity_risks": [
-      "苏珩实存现银约一百三十一两七钱（141.7-第57章包船10两）；官职仍为大理寺从九品司务，持御前查案乌金腰牌、谢骁云纹精铁鱼符、卫青山所赠南京死桩青铜扁铃（夫子庙后街“老陈记油纸伞铺”敲三长两短）及F014《两淮二十四万两解京盐银过关勘合》",
-      "扬州五日死限已于第66章解除，三大专精温养圆融；第三缕护身文气完好满状态未消耗（严守留待后续南京死局）",
-      "严守诚、吴文远、马进宝已于十月二十九日午时囚车押京正式退场；扬州留守线：卫青山（左臂养伤、护仪真二万四千引官盐、八百里飞鸽传讯）、周烈（扬州卫指挥使）、孙有才（官复原职协理清册）",
+      "苏珩实存现银约一百三十一两七钱；官职大理寺从九品司务，持御前查案乌金腰牌、云纹精铁鱼符及F014龙江关勘合",
+      "第三缕护身文气已于第86章古渡口暗滩震碎三支淬毒破甲箭后彻底耗尽（当前护身文气为0，在本次大案结算前再无护盾）",
+      "《因果判官簿》十日索命死限（十月三十日子时起至十一月初十日子时止）尚未解除，当前为十一月初九日未时末，仅余约四个时辰",
       "京城留守线：谢骁（北镇抚司千户，正五品，切忌误称指挥使）、徐秉文（正六品大理寺左寺丞）、赵明诚（正七品都察院御史）、韩正（刑部提牢司主事）、沈秋棠（松云斋守业寡母）",
-      "活跃主线伏笔：F014（南京龙江关二十四万两盐银过关勘合，预计第95章回收）；前日夜里（十月二十八日夜）仪凤门外二十四万两盐银主官船离奇“触礁沉江”"
+      "活跃伏笔：F014（南京龙江关二十四万两盐银过关勘合，预计第95章回收）；F015（京城幕后东厂大人物灰鸽警告高禄“断尾自保，敢吐半字，徽州灭门”，直指第三段徽州线与京城靠山）"
     ],
     "long_term_constraints": [
       "朝代为架空明中叶景宁年间，三法司、锦衣卫、东厂、科举、漕运全按大明实制",
@@ -238,26 +314,26 @@
       "物价刻度：1两=10钱=1000文，无品书吏月俸米1石碎银8钱"
     ],
     "next_chapter_commitments": [
-      "开启第二卷第二段《留都沉船录》（第73章起）：十月三十日抵南京仪凤门外长江口，直面二十四万两解京盐银主官船“触礁沉江”悬案与南京守备太监高禄、龙江关铁桶杀局"
+      "第93章高禄当堂反咬嫁祸高福，苏珩携锦衣卫直扑守备府内库夹墙起出二十四万两真盐银与真账册"
     ],
     "position": {
-      "scene": "瓜洲渡口以西长江江面官船上",
-      "story_time": "景宁七年十月三十日巳时",
+      "scene": "南京刑部大堂",
+      "story_time": "景宁七年十一月初九日未时末",
       "volume": "第二卷",
       "volume_start_chapter": 51
     },
     "recent_chapters": [
       {
-        "chapter": 70,
-        "summary": "周烈举包铁大木盾替苏珩挡下三支淬毒短箭（保住第三缕护身文气未动），三死士被弩阵射杀、院内余匪全灭、老周抢出三口密档箱；马进宝劈倒亲随冲上栈桥欲跳河，遭卫青山柳叶飞刀钉穿右腕、周烈长枪锁喉生擒，苏珩从其贴身暗袋搜出“南京龙江关”未拆火漆官封"
+        "chapter": 90,
+        "summary": "在宋老舵指认下，熟水军士自暗礁东侧二丈四尺淤泥坑捞出四口贴有两淮与龙江关完好双封条的黑木大银鞘；陆秉谦喜极借双封条反咬天灾，苏珩却只轻轻敲击木鞘听出沉闷哑音、当众封押四口银鞘直奔南京刑部三司大堂公审；高禄神色骤僵，暗中打手势遣心腹轿夫狂奔回守备府后院销赃善后。"
       },
       {
-        "chapter": 71,
-        "summary": "苏珩拆验《两淮二十四万两解京盐银过关勘合》（正式埋设F014），对勘残账坐实二十四万两黑银十月十九日装八艘官船抵南京仪凤门外龙江关；囚车中马进宝疯狂大笑吐露南京守备太监洗白黑银并诅咒苏珩必死秦淮河，被塞木核押入大牢，苏珩定计明日渡江赴宁"
+        "chapter": 91,
+        "summary": "南京刑部尚书、南京左副都御史、南京大理寺卿三司堂官升堂会审；苏珩逐一呈上宋老舵目击证词、三尺二寸吃水线与两万五千斤明斤实算、船底铁钻孔及周德海六船工井水溺亡尸格，铁证步步紧逼；高禄绝境下仍死咬堂下四口双封条完好的沉江官银鞘反扑，赌苏珩不敢擅毁解京官封。"
       },
       {
-        "chapter": 72,
-        "summary": "严守诚、吴文远、马进宝三犯囚车押解进京正式退场，铁证密折八百里加急递乾清宫与谢骁；卫青山辞别赠南京老陈记油纸伞铺青铜扁铃死桩暗记；十月三十日苏珩携周德海乘官船过瓜洲入长江，东下商船忽报前日夜里仪凤门外二十四万两盐银主官船“触礁沉江”，正式开启《留都沉船录》"
+        "chapter": 92,
+        "summary": "面对高禄以“擅毁解京官银立斩”相逼，苏珩以乌金腰牌与天子密谕立军令状，命锦衣卫当堂铁斧劈开四口双封条官银鞘并重锤砸银，薄银皮应声崩裂、灰黑沉重铅锡内芯滚落满堂！苏珩再亮出七号旧坞青铜范模当众卡合碎银残壳分毫不差；陆秉谦瘫软认命，高禄受京城灰鸽“徽州灭门”警告所慑，决意弃高福断尾自保。"
       }
     ]
   },
@@ -387,12 +463,21 @@
       "status": "已埋",
       "summary": "从生擒的东厂档头马进宝贴身内袋搜出的《两淮二十四万两解京盐银过关勘合》（盖南京户部清吏司与龙江关关防大印），对勘永丰盐栈残账坐实景宁七年十月十九日二十四万两假盐银装八艘官船顺江抵南京仪凤门外龙江关口，直指南京守备太监洗白黑银",
       "updated_chapter": 71
+    },
+    "F015": {
+      "id": "F015",
+      "importance": "高",
+      "planned_resolution_chapter": 118,
+      "planted_chapter": 88,
+      "status": "已埋",
+      "summary": "十一月初六夜乾清宫降密谕之际，京城幕后东厂大人物放灰鸽飞书警告高禄“断尾自保，敢吐半字，徽州灭门”，直指京城靠山与徽州软肋",
+      "updated_chapter": 88
     }
   },
   "imported_through_chapter": 0,
-  "last_committed_chapter": 72,
+  "last_committed_chapter": 92,
   "schema_version": 4,
-  "state_revision": 92,
+  "state_revision": 179,
   "timeline": {
     "E001": {
       "characters": [
@@ -1571,44 +1656,343 @@
       "reveal_status": "已揭示",
       "story_time": "景宁七年十月二十九日午时至十月三十日巳时",
       "updated_chapter": 72
+    },
+    "E074": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "高禄",
+        "陆秉谦"
+      ],
+      "first_recorded_chapter": 73,
+      "id": "E074",
+      "objective_fact": "苏珩携周德海抵南京仪凤门，见三百料沉船斜插滩涂；高禄与陆秉谦以天灾红印卷宗逼其画押。苏珩拒签并借判官簿识海虚影开启十日索命死限（至十一月初十日子时），锁定吃水线与船工尸身两大破绽。",
+      "reader_knowledge": "读者已知南京沉船案十日死限开启，高禄与陆秉谦合谋做实天灾红印",
+      "reveal_chapter": 73,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十月三十日未时至亥时",
+      "updated_chapter": 73
+    },
+    "E075": {
+      "characters": [
+        "苏珩",
+        "周德海"
+      ],
+      "first_recorded_chapter": 74,
+      "id": "E075",
+      "objective_fact": "苏珩与周德海在仪凤门滩涂实测沉船吃水线仅三尺二寸、比满载浅一尺八寸（少近两万斤），并验出船底铁钻凿孔，当众击碎“满载触礁”谎言。",
+      "reader_knowledge": "读者已知沉船系空船人为钻孔凿沉，二十四万两盐银沉船前已被转移",
+      "reveal_chapter": 74,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初一日辰时",
+      "updated_chapter": 74
+    },
+    "E076": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "高禄",
+        "陆秉谦"
+      ],
+      "first_recorded_chapter": 75,
+      "id": "E076",
+      "objective_fact": "苏珩验出六具船工尸首口鼻无江沙却带冷井泥与石灰味，坐实陆上闷杀抛江，线索指向龙江宝船厂旧坞；高禄与陆秉谦密谋封锁滩头并策动十三道言官联名参奏。",
+      "reader_knowledge": "读者已知六船工遭灭口抛江，高禄将用十三道言官围剿苏珩",
+      "reveal_chapter": 75,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初一日午时至未时",
+      "updated_chapter": 75
+    },
+    "E077": {
+      "characters": [
+        "苏珩",
+        "陈九"
+      ],
+      "first_recorded_chapter": 76,
+      "id": "E077",
+      "objective_fact": "苏珩易容脱梢，于夫子庙老陈记油纸伞铺以青铜扁铃与云纹鱼符接头北镇抚司死桩陈九，得知十月二十七日夜官船被拖入龙江宝船厂七号旧坞，目击老匠宋老舵正被守备府搜捕。",
+      "reader_knowledge": "读者已知陈九入局、官船在十月二十七日夜进七号旧坞，老匠宋老舵是关键活口",
+      "reveal_chapter": 76,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初一日戌时",
+      "updated_chapter": 76
+    },
+    "E078": {
+      "characters": [
+        "苏珩",
+        "陈九",
+        "宋老舵"
+      ],
+      "first_recorded_chapter": 77,
+      "id": "E078",
+      "objective_fact": "苏珩与陈九抢下目击老匠宋老舵，得知十月二十七日夜高禄亲兵在宝船厂七号旧坞生土熔炉现铸假元宝封入四十八口银鞘；宋老舵献上银白废料，苏珩听音断定内藏玄机。",
+      "reader_knowledge": "读者已知沉船银鞘里并非空箱，而是旧坞连夜私铸的假银",
+      "reveal_chapter": 77,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初二日寅时至辰时",
+      "updated_chapter": 77
+    },
+    "E079": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "陈九"
+      ],
+      "first_recorded_chapter": 78,
+      "id": "E079",
+      "objective_fact": "苏珩劈开熔炉废料验明“外银内铅”夹心假银，识破高禄“真银入私库、假银沉江备捞”的连环毒计；探知高福今晚子时沉模灭迹，定计亥时夜袭七号旧坞夺模。",
+      "reader_knowledge": "读者已知“外银内铅”掉包真相，今晚亥时将在七号旧坞正面夺模",
+      "reveal_chapter": 78,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初二日未时",
+      "updated_chapter": 78
+    },
+    "E080": {
+      "characters": [
+        "苏珩",
+        "陈九",
+        "周德海"
+      ],
+      "first_recorded_chapter": 79,
+      "id": "E080",
+      "objective_fact": "苏珩与陈九等人涉暗渠夜潜宝船厂七号旧坞，撞破高福欲将两块两淮官银青铜范模与假银残坯沉江灭迹，陈九暴起突袭，苏珩直扑石案夺模。",
+      "reader_knowledge": "读者已知苏珩小队在七号旧坞当场撞破高福毁证并发动突袭",
+      "reveal_chapter": 79,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初二日亥时",
+      "updated_chapter": 79
+    },
+    "E081": {
+      "characters": [
+        "苏珩",
+        "陈九",
+        "周德海"
+      ],
+      "first_recorded_chapter": 80,
+      "id": "E081",
+      "objective_fact": "苏珩小队在高福亲兵围杀下浴血突围，成功夺得两块两淮官银青铜范模与两锭外银内铅假银残坯撤回城南暗桩；高福急报高禄，留都封城风暴将至。",
+      "reader_knowledge": "读者已知核心物证（青铜范模与假银坯锭）已落入苏珩之手，全城围剿在即",
+      "reveal_chapter": 80,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初二日子夜",
+      "updated_chapter": 80
+    },
+    "E082": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "高禄",
+        "陆秉谦"
+      ],
+      "first_recorded_chapter": 81,
+      "id": "E082",
+      "objective_fact": "高禄与陆秉谦发动留都十三道言官八百里急疏参奏苏珩，并以标营重兵封城软禁南京驿馆。苏珩写就乾清宫密疏血书，安排周德海穿官袍留驿馆演空城计，自己定计今夜随陈九自秦淮河突围送证。",
+      "reader_knowledge": "读者已知驿馆被围、陆路封死，周德海留守演空城计掩护苏珩夜走秦淮河",
+      "reveal_chapter": 81,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初三日辰时至申时",
+      "updated_chapter": 81
+    },
+    "E083": {
+      "characters": [
+        "苏珩",
+        "陈九",
+        "周德海"
+      ],
+      "first_recorded_chapter": 82,
+      "id": "E083",
+      "objective_fact": "苏珩借老周空城计潜出驿馆，与陈九等乘孤舟经东水关突围，却遭东水关把总出卖，刚出城五里即撞上横江铁锁与火船埋伏。",
+      "reader_knowledge": "读者已知东水关内应反水，苏珩与陈九孤舟陷入秦淮火船铁锁绝境",
+      "reveal_chapter": 82,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初三日戌时",
+      "updated_chapter": 82
+    },
+    "E084": {
+      "characters": [
+        "苏珩",
+        "陈九"
+      ],
+      "first_recorded_chapter": 83,
+      "id": "E084",
+      "objective_fact": "秦淮河面火船撞碎孤舟，三名北镇抚司死桩阵亡；陈九奋力劈断铁锁拖苏珩泅渡至南岸芦苇荡，守备府暗卫放猎犬沿血迹疯狂追杀。",
+      "reader_knowledge": "读者已知孤舟全毁、三死桩牺牲，苏珩与陈九带伤陷南岸芦苇荡遭猎犬追捕",
+      "reveal_chapter": 83,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初三日亥时",
+      "updated_chapter": 83
+    },
+    "E085": {
+      "characters": [
+        "苏珩",
+        "陈九"
+      ],
+      "first_recorded_chapter": 84,
+      "id": "E085",
+      "objective_fact": "南岸血战中陈九遭砍断左臂，拼死留身断后拖住猎犬与暗卫；苏珩背负范模血书孤身奔抵古渡口暗滩，却撞入高福设伏的强弩绝杀圈。",
+      "reader_knowledge": "读者已知陈九断臂断后生死未卜，苏珩孤身踩中暗滩毒箭伏击",
+      "reveal_chapter": 84,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初三日亥时末",
+      "updated_chapter": 84
+    },
+    "E086": {
+      "characters": [
+        "苏珩"
+      ],
+      "first_recorded_chapter": 85,
+      "id": "E086",
+      "objective_fact": "苏珩在古渡口暗滩遭高福合围，以诈语攻心套实二十四万两真盐银藏于南京守备府内库偏殿夹墙暗库；高福杀机暴起，近距齐射三支淬毒破甲重箭直取苏珩咽喉心口。",
+      "reader_knowledge": "读者已知真盐银藏匿点（守备府内库偏殿夹墙暗库），苏珩面临必死毒箭绝杀",
+      "reveal_chapter": 85,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初四日子时末",
+      "updated_chapter": 85
+    },
+    "E087": {
+      "characters": [
+        "苏珩"
+      ],
+      "first_recorded_chapter": 86,
+      "id": "E087",
+      "objective_fact": "苏珩第三缕护身文气爆发震碎三支淬毒重箭并彻底耗尽；北镇抚司城外接应骑兵及时杀到击退高福。苏珩咬指补写真盐银夹墙藏址，遣两骑死桩携血书与半锭夹心假银八百里疾奔京城交谢骁，力竭昏迷。",
+      "reader_knowledge": "读者已知苏珩第三缕护身文气彻底归零（后续无护盾），血书与夹心假银已星夜北上京城",
+      "reveal_chapter": 86,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初四日丑时",
+      "updated_chapter": 86
+    },
+    "E088": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "陈九",
+        "高禄"
+      ],
+      "first_recorded_chapter": 87,
+      "id": "E088",
+      "objective_fact": "苏珩古刹养伤，知断臂陈九获救保命、送书死桩已过滁州；高禄抄驿馆擒周德海，初五张榜宣称十一月初九日辰时公开斩首周德海逼苏珩现身。苏珩按捺奇袭冲动，命暗桩死盯守备府内库与刑场，静候京城密谕。",
+      "reader_knowledge": "读者已知陈九保命、周德海被擒将于初九辰时问斩，生死竞速系于京城密谕能否准时抵宁",
+      "reveal_chapter": 87,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初四日至初五日",
+      "updated_chapter": 87
+    },
+    "E089": {
+      "characters": [
+        "谢骁"
+      ],
+      "first_recorded_chapter": 88,
+      "id": "E089",
+      "objective_fact": "谢骁携染血密疏与半锭夹心铅银闯乾清宫夜奏，景宁帝震怒连降两道密谕并赐虎符，令南京锦衣卫五百缇骑封江封府听苏珩节制、三司公开会审；同夜京城幕后大人物暗放灰鸽南下警告高禄“断尾自保，敢吐半字，徽州灭门”（埋F015）。",
+      "reader_knowledge": "读者已知天子密谕与虎符已星夜南下，且京城幕后黑手已飞鸽警告高禄断尾",
+      "reveal_chapter": 88,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初六日亥时",
+      "updated_chapter": 88
+    },
+    "E090": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "高禄",
+        "陆秉谦"
+      ],
+      "first_recorded_chapter": 89,
+      "id": "E090",
+      "objective_fact": "鬼头刀落瞬间，天子朱笔密谕与调兵虎符准时抵宁，五百南京锦衣卫缇骑破场救下周德海并压制标营；苏珩公开宣旨，押逼高禄与陆秉谦同赴仪凤门江面当众打捞沉江官银鞘。",
+      "reader_knowledge": "读者已知周德海获救、南京锦衣卫已奉旨封江封府，高禄彻底失去兵权压制",
+      "reveal_chapter": 89,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初九日辰时",
+      "updated_chapter": 89
+    },
+    "E091": {
+      "characters": [
+        "苏珩",
+        "高禄",
+        "陆秉谦",
+        "宋老舵"
+      ],
+      "first_recorded_chapter": 90,
+      "id": "E091",
+      "objective_fact": "仪凤门江底按宋老舵所指捞出四口双封条完好的黑木银鞘，陆秉谦趁机叫嚣天灾；苏珩敲鞘辨出铅芯哑音，命锦衣卫封押四鞘直赴南京三司大堂。高禄大骇，暗遣心腹奔回守备府后院。",
+      "reader_knowledge": "读者已知四口夹心假银鞘已出水并押往三司大堂，高禄已暗遣心腹回府图谋灭迹",
+      "reveal_chapter": 90,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初九日巳时",
+      "updated_chapter": 90
+    },
+    "E092": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "宋老舵",
+        "高禄",
+        "陆秉谦"
+      ],
+      "first_recorded_chapter": 91,
+      "id": "E092",
+      "objective_fact": "南京三法司升堂公审沉船案，苏珩以宋老舵证词、水线明斤算重、铁钻孔与井水尸格连环击溃天灾说；高禄死死咬住堂下四口双封条完好的官银鞘作为最后防线反咬苏珩。",
+      "reader_knowledge": "读者已知人证、船证、尸证尽数过堂，终极胜负悬于当堂劈开四口双封条官银鞘",
+      "reveal_chapter": 91,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初九日未时",
+      "updated_chapter": 91
+    },
+    "E093": {
+      "characters": [
+        "苏珩",
+        "周德海",
+        "高禄",
+        "陆秉谦"
+      ],
+      "first_recorded_chapter": 92,
+      "id": "E093",
+      "objective_fact": "苏珩持天子密谕当堂劈开四口双封条官银鞘并重锤砸裂雪白银皮，灰黑铅心滚落满堂，随即以七号旧坞青铜范模当众卡合残壳铁证如山。陆秉谦崩溃瘫地，高禄受京城“徽州灭门”警告所慑，决意弃高福断尾自保。",
+      "reader_knowledge": "读者已知“外银内铅”当堂铁证爆破、陆秉谦彻底崩盘，高禄正企图推高福顶罪断尾，留待第93–95章抄内库起真银、解十日死限",
+      "reveal_chapter": 92,
+      "reveal_status": "已揭示",
+      "story_time": "景宁七年十一月初九日未时末",
+      "updated_chapter": 92
     }
   },
   "wordcount_records": {
     "1": {
       "actual": 2466,
-      "body_sha256": "392f3f993b44e358c0b2009d0072e18a5d233ca8f201177485f42eea45f4b57d",
+      "body_sha256": "1d20c973185f5a95cec66995c829629c6a7fea93cf969619d8fcb43ee1352463",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
       "target": 2200
     },
     "2": {
-      "actual": 2419,
-      "body_sha256": "de460fd811d0418cf97d50fac29f20f5e8d1d7f4c3e74198d47473158c85b5f9",
+      "actual": 2420,
+      "body_sha256": "00965afea5763f7b905fec705b77ddff451f56c08d172e585465e4f5c846eb6a",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "3": {
-      "actual": 2398,
-      "body_sha256": "1c7936d5037e576238adc83c1b7c1248959fb64ee046518dc166d62a7a8c65b2",
+      "actual": 2396,
+      "body_sha256": "dfdb2d54ebc4c3cb2891ae7347ec5d80917afed0161a5ab8fb3c848481a2ed10",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "4": {
-      "actual": 2365,
-      "body_sha256": "322da30ef90867b6a56004ecdf4c524317d4a7af1b03fb0825cba032844ce952",
+      "actual": 2363,
+      "body_sha256": "59ed45fa6fe57d6149a09ea6dddd7c1c73919726d328318bf441af283bece559",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "5": {
-      "actual": 2197,
-      "body_sha256": "d5e7812b07b775458d3d71e7b6b772affa1dfc285c6f27fee4e3b20076f7e299",
+      "actual": 2194,
+      "body_sha256": "a3d02c49b1535645a1a586ed322f5b19a26552e10fa3c5375d1a7c1a0622251e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -1616,127 +2000,127 @@
     },
     "6": {
       "actual": 2242,
-      "body_sha256": "2a66a8acddb711be1e691847e2cc1206ca44a090e8cbf04d7b08b5ba478ba3a8",
+      "body_sha256": "65b371a8fd429f25e27aea264cf09be6b9def98df1fce9935a156858a84f012b",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "7": {
-      "actual": 2157,
-      "body_sha256": "ec6bb46659f09a203e3824bd8b82da29ab3d43596907f7c52f0753a5fdc78c9b",
+      "actual": 2154,
+      "body_sha256": "7ea46eb87e182db9ad4a289bf40fafe0d689950d035790e60e4eb244fe21a59c",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "8": {
-      "actual": 2337,
-      "body_sha256": "4909530c0f97f370df76818815ce5882fce7672e99caa7a637b103b34060f8e9",
+      "actual": 2333,
+      "body_sha256": "872b397d4d6f70e52f3d03d132756908c4e9adf535142df36d1039bf3934d231",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "9": {
-      "actual": 2038,
-      "body_sha256": "3722c5069e0639280c5828ded6928489e737839e1f80551a4adb5a1c26c11427",
+      "actual": 2037,
+      "body_sha256": "a84b0f26237b5490494295cc48c994d99a8ed1ee3185ce634b94ec31e6211dbb",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "10": {
-      "actual": 2165,
-      "body_sha256": "c17f0ff2bf2155de85496729ef26b7226419201d3f99b900c41386891934949c",
+      "actual": 2161,
+      "body_sha256": "9919f24244133a37d4a72c47ceed37ae698341ca3ef46a7db7624b16ca447f35",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "11": {
-      "actual": 1963,
-      "body_sha256": "787dccf5cac738018746085d968d86649b98151e0246f7b029d3aefdfb242c14",
+      "actual": 1959,
+      "body_sha256": "b3c2ebc6403999aeb858ad54e32be0a4b05f7aba6bff4e642e431701c032d41d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "12": {
-      "actual": 1899,
-      "body_sha256": "961d730c7e2259592b86d6dc70ae6147f0462533c7c9be8d27ed5a52450d603f",
+      "actual": 1896,
+      "body_sha256": "01fa9ca6417717ee4fb13546bfc7f3a1c05da61975b9471bdf12a5976f87a583",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
       "target": 2200
     },
     "13": {
-      "actual": 2270,
-      "body_sha256": "821379329f8111e0d561831561ac2a3c80b82d079c42e2c9855a150a20b8ad07",
+      "actual": 2268,
+      "body_sha256": "1866be5f3abb0bca1a479613a893c97b9d8b8d4e84c2a9907a905e501736ae15",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "14": {
-      "actual": 1980,
-      "body_sha256": "f7d97af11b7058196d1936be385f001a6880a41e27b11fb3e109bd9075bfcbc8",
+      "actual": 1976,
+      "body_sha256": "41a11371aba297c513fe13f24761ef6f3d9e54c4fd12c7454d9abab53396abea",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "15": {
-      "actual": 1902,
-      "body_sha256": "d9daaf25270730297bfcc65bd6e93e34c1595aecf968c073a52a5218d5f04361",
+      "actual": 1897,
+      "body_sha256": "ce6bb429cdc6d8991abcb8119756762645db04ba859152ac741725814af83a52",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
       "target": 2200
     },
     "16": {
-      "actual": 2464,
-      "body_sha256": "c27f575ec1b8279ed303cc532945c20afd7ca26ca89c1f262b08dba792c16028",
+      "actual": 2460,
+      "body_sha256": "bf2f4667b71bc61413736273d418ac880d66923c8065497d3b294a0eb41c65b3",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "17": {
-      "actual": 2232,
-      "body_sha256": "217cfbfdae5726ba96da4eefc2a5586b23c541c4feb101735d67f63c756aa988",
+      "actual": 2230,
+      "body_sha256": "bcd9bebbb2b4a2f6d21927f4384fb16d6b7e99b21ecf1bb0a7a9d8884cddd1c0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "18": {
-      "actual": 2197,
-      "body_sha256": "871ec654d18a165636c2af269fb4e0eb0df394bfe5fd389e3cdec9988e18a1c5",
+      "actual": 2195,
+      "body_sha256": "aef87c775c35af42a5822571ccdc7e1dac928128dbc8e9c412ec7fb960a89fd0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "19": {
-      "actual": 2463,
-      "body_sha256": "b11a5dae4860474290db189b94559db3bef209d0090dccaff3a7277091fda570",
+      "actual": 2459,
+      "body_sha256": "3d65789bc13cfd835438b9ab4670e78ccff34286b33b6dae6ce3aef31228babf",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "20": {
-      "actual": 2237,
-      "body_sha256": "b847940086400208f841b7bf2e9357437b9241d7715f632b8276e4a63be87993",
+      "actual": 2234,
+      "body_sha256": "ff3e551afe06d688812e35a8640199afc5cc406195ab50951596c6a4a98377c1",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "21": {
-      "actual": 2360,
-      "body_sha256": "7daa7e970ae0de695e436059cb89522220b6d40fdac6da696a6e75f0db6a53e3",
+      "actual": 2356,
+      "body_sha256": "c238ab94e3e20485b73feb35bf4e541d2996c49bb9301c4b4363783ede4fa735",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -1744,7 +2128,7 @@
     },
     "22": {
       "actual": 2289,
-      "body_sha256": "3627401e8fbf79d596244ee31b5be352e7d6592aeafb4c7fc46db62e10152a52",
+      "body_sha256": "1ed7d14f94322808855f5fb1142391945556bd00f459bb679ea69c3220db3a21",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -1775,64 +2159,64 @@
       "target": 2200
     },
     "26": {
-      "actual": 2083,
-      "body_sha256": "feb65381394de2afd1228f7b3b2c52333aa1dfc991d4b7af9e42b06d270cd481",
+      "actual": 2091,
+      "body_sha256": "a13f286b2d16373ba5fd0c57ca599ab30f3794f30ca1930bf1228b30db23f5e3",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "27": {
-      "actual": 2366,
-      "body_sha256": "341cb15307a33ebd9a47a93a9022d23b10acb751d1bf436acc80d6e54ddb6c5d",
+      "actual": 2379,
+      "body_sha256": "9f2b64e2f51a14fa3d825d06dd0e5c99ac184842c0d560796fcc4c2a5938dbb3",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "28": {
-      "actual": 2010,
-      "body_sha256": "cc4161778778815953c546856946ffb948fa9eb6f60f27b19c5116c345a54358",
+      "actual": 2013,
+      "body_sha256": "0af547dff4b16f09313d3425694a0fdc70cae8725bc9d91482cb772956feefe4",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "29": {
-      "actual": 2309,
-      "body_sha256": "1f67b6674767e7eea3ed9f1fad645f1040ad29b6a8521c0b234e035f90fb6f61",
+      "actual": 2317,
+      "body_sha256": "af10a7fa50507e9fd53e88bc4bedb52977277fec494deeccd4aeab4aca86b425",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "30": {
-      "actual": 2356,
-      "body_sha256": "8ef8802a307dbf682639d7356b5b42fea70bb245a1ec514cfe42a1b4d9cf0bd9",
+      "actual": 2343,
+      "body_sha256": "bb04a57a510a4d6dc21ccd44ce5d62eb447067b8ff871d16041e0badd89a7161",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "31": {
-      "actual": 3068,
-      "body_sha256": "0c89c96020b69f52683cfbd57395a8611a877b4820aaee39ac3e57012ae1c97e",
+      "actual": 3063,
+      "body_sha256": "c8dd994275ac85f4f64e476fb787565180c7968bacff82c023557941687a4769",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "32": {
-      "actual": 2584,
-      "body_sha256": "bb04aa6a45a53e46acbfe36d5a62dcc0b00861bec12e67ff59bd7661c6238f63",
+      "actual": 2588,
+      "body_sha256": "96fa18a63d98e816c0c53fb9c0d2888cb029977f89992bf891b7900c0d0299a2",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "33": {
-      "actual": 2772,
-      "body_sha256": "ca68ca9fbdad00e9816a29c231501ebea41a583ddb089ea37bad767491e6dede",
+      "actual": 2769,
+      "body_sha256": "f90584521005194fb2d01f96f3198d0036738d9e4d81a24090b7cb1ef015be03",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
@@ -1840,39 +2224,39 @@
     },
     "34": {
       "actual": 2649,
-      "body_sha256": "5566a78ddb4a39657f288ba6c9bd469ed95f869949aaf6e5aff7b7aa9bc79ff8",
+      "body_sha256": "028d807790f8ee49f9608ca01b67e1e920bb74cc47551c0495a8d3d7937e97dc",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "35": {
-      "actual": 2663,
-      "body_sha256": "019ac16903148c543912fa433ecb99b1b871389ec701edbd164e17097df4be6e",
+      "actual": 2660,
+      "body_sha256": "034c832d311cf68d146497786749f1da9f520adf7a9638b01687661b9a8a23b8",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "36": {
-      "actual": 2725,
-      "body_sha256": "feea418788edce7c9a4bf548e0aafd2500272d678bb09b421fad9e4bc6d3f59b",
+      "actual": 2729,
+      "body_sha256": "4d78df3070c3ccffa2fba808e526d92a169290f27a844434a0dd4e5ad633de2b",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "37": {
-      "actual": 2895,
-      "body_sha256": "a374155b2d4fb1b3e0567e1fb3f8ddd34627caf86e7b7f79be466cc4a39ad620",
+      "actual": 2894,
+      "body_sha256": "da07400c87b6ae6b0a0d0293d44f74dcde316fe328804be2cf9a74d2dc1f3019",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "38": {
-      "actual": 3009,
-      "body_sha256": "0492d4227ef219dba438990b3742ff2f50a63de585d3c74775ec40ba5ca0fe09",
+      "actual": 3031,
+      "body_sha256": "4a805a06ba975b5613738f82b6375cb53bc901ff19c458920ce92b91e45de806",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
@@ -1880,39 +2264,39 @@
     },
     "39": {
       "actual": 2636,
-      "body_sha256": "c1eb38d2d5f4c5af88113d0ddf56c0ac69847f0282007a31c8ff0b28160ffcd8",
+      "body_sha256": "387b70dd32fee85f08c49107f6ad36a36492e48817947e1aedf06ac8a17c29d3",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "40": {
-      "actual": 2514,
-      "body_sha256": "424a352310150afea57dc242b649364725ccf2147ea15c536c05b4c397f464c2",
+      "actual": 2513,
+      "body_sha256": "36ffc2c4675c58af3efcfd1ba071670b95a0b29358c6a52e1922eb2b6c36d612",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
       "target": 2200
     },
     "41": {
-      "actual": 2473,
-      "body_sha256": "d03be6f4994a04603bd0f30b131526b0de5ec745200a1038a9566a29ac7f1d8a",
+      "actual": 2472,
+      "body_sha256": "860b2cd5908ffb22816c2b67d930644f6f4b3072eb63a94d2dd66d94fa749edd",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
       "target": 2200
     },
     "42": {
-      "actual": 2364,
-      "body_sha256": "a94425ccbf09dcebf4391d73491c759ee4085e6a19af3a53ae08077d3ea4c239",
+      "actual": 2362,
+      "body_sha256": "5e4c926edfcf1e8971127cca61ac8105a7c30f0157e2054116ac467c9508dbd5",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "43": {
-      "actual": 2491,
-      "body_sha256": "0489af91915ce361cb0a2748774ff9c88e1ccdcc1fc02e6abc6462b0e3348427",
+      "actual": 2490,
+      "body_sha256": "4c86e93979c64b1e694b3390f1d468215df943e906dea6ba8fd118cc2af16dd4",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
@@ -1920,66 +2304,66 @@
     },
     "44": {
       "actual": 3035,
-      "body_sha256": "d14de7182c8032d20273209e34a6a6e69da313ab84b79ac58cc32c8b0a94fad2",
+      "body_sha256": "cfc46ad4ee5a2537b8ee86657b961e8c395fa6d5518a5aa412e48bcc269f3fc0",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "45": {
-      "actual": 2975,
-      "body_sha256": "359debdea08d3e5efe6838c6918f6767841ccb2ea903d1c706a301a255415c5b",
+      "actual": 2977,
+      "body_sha256": "b024923b1fec256c347d9ddb8199f51920a21875c4004373e213c18984d29d84",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "46": {
-      "actual": 2338,
-      "body_sha256": "dce30fa6aa0a1d5104df1eb6622af14591e27f314c39266f7c856ea93b0cbd43",
+      "actual": 2336,
+      "body_sha256": "25fcb0e4335ade0bbd531e24460465b48da3a9bf7aa508d1cc018edc78fd7339",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "47": {
-      "actual": 2722,
-      "body_sha256": "309b6e75610fc7b3f9016cd01c6d5e1914fa383ef377f137e04a8896b8b0ee74",
+      "actual": 2723,
+      "body_sha256": "e03f9fc5d7183c4c996b21d8c6f6bd6f465c46dd2d4d92ddfdc686f9b53d34ad",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "48": {
-      "actual": 2789,
-      "body_sha256": "401eaf25153e4d4ec136d64f36dab3a629ad3031fc479a2a7131519c0c2a5425",
+      "actual": 2791,
+      "body_sha256": "4fb228296c961bec561f4455b0ddc16a6bc41b8fc29a646ac3811c100ac29e9d",
       "metric": "visible_chars_v1",
       "resolution": "accepted_current_length",
       "status": "over",
       "target": 2200
     },
     "49": {
-      "actual": 2424,
-      "body_sha256": "a60332f046f97e7ccb57455970438fa79887af224964cac730526678a5d3406d",
+      "actual": 2422,
+      "body_sha256": "5ec1b5af0b23312837dbb75a131806433864386766938a463406b3d01874f408",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "50": {
-      "actual": 2528,
-      "body_sha256": "dd3cfaa19f37c37193bc21289bf44fc5ba1bb76b6e4f083102088f70a119c156",
+      "actual": 2527,
+      "body_sha256": "02033fd905aa5e251e61dd14853be95a49d6aac76f2d974ab65aba6f1b43c56e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
       "target": 2200
     },
     "51": {
-      "actual": 2524,
-      "body_sha256": "bba693f0c760e30610f9d66e02191ff5f8472297b29f1ab64f2859d269953060",
+      "actual": 2533,
+      "body_sha256": "1af4dcf0ffaff2f02056873f77c3294ba372e46ce15553bd5f722f73c41ed664",
       "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "borderline",
+      "resolution": "accepted_current_length",
+      "status": "over",
       "target": 2200
     },
     "52": {
@@ -1991,8 +2375,8 @@
       "target": 2200
     },
     "53": {
-      "actual": 2522,
-      "body_sha256": "290a8ecd896b54940458421d39e18ba68326239e3f300bceb7bad335289c4619",
+      "actual": 2521,
+      "body_sha256": "6f818678cfdc46d57e2154f3294acb3bed093c78a3bb91c9937602d945c6ea21",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
@@ -2000,15 +2384,15 @@
     },
     "54": {
       "actual": 2137,
-      "body_sha256": "1947617a441d3117f668081cea42d84ce6cb46d7305df6311a223a86d6b6c5b2",
+      "body_sha256": "86b364ace4c83bbe9c427f611b916d31a6b0bc4e827b4f5ad62acafde5f23acc",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "55": {
-      "actual": 2383,
-      "body_sha256": "940b8dd3a873ac46023edba5742afe2203665e23eb9c702f277bbc8f227483a4",
+      "actual": 2382,
+      "body_sha256": "af2c30d64d215c97b7524703ac0c77064507ed8dc5a76c4d246785d257b4a849",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2023,8 +2407,8 @@
       "target": 2200
     },
     "57": {
-      "actual": 2123,
-      "body_sha256": "61e29ad8c8ed672d581b6c84a5180d1121c2fb87c7d18b6a62f4a4f39f8132b4",
+      "actual": 2122,
+      "body_sha256": "98f3d669aa59378e11f156c18dad9b4a6e68933d599624c6d7882c5af45e01ec",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2032,7 +2416,7 @@
     },
     "58": {
       "actual": 1952,
-      "body_sha256": "afaf8cfb3363a2725dda1bd03cbb317c2473d5b53c3170f2c9874a941f08c708",
+      "body_sha256": "3106f4d24a5f1da72646ea37e99ac4134e4e5daefe6fbbcf1d0ef77bd7c016b1",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2048,7 +2432,7 @@
     },
     "60": {
       "actual": 2276,
-      "body_sha256": "a17141c454591368991e2a3ac5db571b795746a07f863b91fa3e10a9487784e7",
+      "body_sha256": "bee85a92d57f1d40d3cdc46cfdd7734b118f3659d106ddfaecc6f74971de32c9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2056,23 +2440,23 @@
     },
     "61": {
       "actual": 2253,
-      "body_sha256": "fa50e3b61b77c8a38764da5abd90672651306d26a1b89c4c845ce23d52415f66",
+      "body_sha256": "a6232600ddefd9c8be27a8835d9e5a90d7ca4405badc4b0288cfb4e57dff6f7f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "62": {
-      "actual": 2314,
-      "body_sha256": "6ecd473f61852b810fa938fe4e5d53932c9990f0c014be3ff3cac18f959b9cc5",
+      "actual": 2310,
+      "body_sha256": "b32b2350551345086e23c6cd3f1f31020372b154e6581e8167eae0290a422a96",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "63": {
-      "actual": 2187,
-      "body_sha256": "a5f9a54d7b44e81ab54e830dfd8b7a27f458566e0714855a5eba3ef6f623b5d6",
+      "actual": 2186,
+      "body_sha256": "b038e5a979044571f8003365f88ed3649979327c8781d6706702687ce39996aa",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2088,15 +2472,15 @@
     },
     "65": {
       "actual": 2101,
-      "body_sha256": "4f197df8173d1893f0595c57cbd8cc5107412dcc37014d2c96c877b392b081c1",
+      "body_sha256": "4bfc40f85c314c5f28df979ec9c5cddee223d81ae6f50dcc0907f055da1fa00e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "66": {
-      "actual": 2156,
-      "body_sha256": "0c5e8ff1779baead10b0d3b842149ec9b20ad224f5faf8b1ff8d0f4b6bf69acc",
+      "actual": 2168,
+      "body_sha256": "04a7111b6983bee9cd38b623062440abe870512de92f0b40552ea5c34ad076ab",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2112,7 +2496,7 @@
     },
     "68": {
       "actual": 2267,
-      "body_sha256": "695cee69211305939bea316be64d28f3334a553fc933825d6ab30c2e9ad191a2",
+      "body_sha256": "3b71baffbb8e4ddb347bc6bcb37e74cf09bb1b4eb636d22848fba58436f20b8a",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2120,7 +2504,7 @@
     },
     "69": {
       "actual": 1891,
-      "body_sha256": "8823c7494ca0272c3e9dfcfe67ba1d7322df0bb4e531739a98e23f9ec4c1646b",
+      "body_sha256": "f90b2949bf1e4f9219d0ad31ed10d24a380a86bc8900fef06bcb799c907e8b27",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "borderline",
@@ -2128,23 +2512,183 @@
     },
     "70": {
       "actual": 2033,
-      "body_sha256": "eee1c6ede2ce32570820987e1b816a20c5912706979114cd17d8a2ee0febde1a",
+      "body_sha256": "99a954cb9ffd4ef626de7dabe86fc56154725e2741f5c7f5b3dd29b311bd2550",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "71": {
-      "actual": 2132,
-      "body_sha256": "adc9d07f86e22fcb8d14ebe957a4f6ef1f5d56e9cdb48be34dad72f04959ed03",
+      "actual": 2303,
+      "body_sha256": "d08a8dc0ce19badbbf56db707d2502d2a15dc626662566b956cc580627ecf206",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "72": {
-      "actual": 2323,
-      "body_sha256": "0b94757e2490a7204e40b4b04cb2616786c9be2395f39de32ed290006822e51b",
+      "actual": 2352,
+      "body_sha256": "f714e54ca4be10fea243edd65ea80f18ce044bf49974dd1ef9aaa3f411f4601e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "73": {
+      "actual": 2292,
+      "body_sha256": "5b44eaa063cf0cae25471487a0e2728b8eb35b4cb607c67af6fd77af285912c3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "74": {
+      "actual": 2306,
+      "body_sha256": "7fae339f766b4ccaf5dd5dbbc1fa6ca984a1d68172abaadc193ec610c3f0f41d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "75": {
+      "actual": 2187,
+      "body_sha256": "35a74bfa8b5069e4a49d49c2b4c79effdda52b85a0100e1b95ab9f1296e05232",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "76": {
+      "actual": 2175,
+      "body_sha256": "0b0d50f509abc44ebc5bcde0da530c6ae2de1f1deb69ac22a5f95e540cb18e8a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "77": {
+      "actual": 2255,
+      "body_sha256": "676c2ae2f1c39eed3b98a013c5c443f9265fdda87d1d4b59fb48d68bd2a3b911",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "78": {
+      "actual": 2122,
+      "body_sha256": "d1373e8b74d08671459e6dff4de2676c462d3d2366bb17c59e7465e537d405c3",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "79": {
+      "actual": 2067,
+      "body_sha256": "665a2480b6e0022027459d46209a948c252545969ed4738350a7b9a1883f1363",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "80": {
+      "actual": 2042,
+      "body_sha256": "ecf90afb361bf0a0369425ab375e0e15a03f721af949c02c3d1f4402b04c701a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "81": {
+      "actual": 2097,
+      "body_sha256": "ae1ddcf57e4d0eae679772022eef08f218b8ea87677a3dbd3d46e1f411f5c955",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "82": {
+      "actual": 2001,
+      "body_sha256": "51dd6e0d27da84df2811676e3e4bf27ee3d5923b62fce70727727ece7b0643b8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "83": {
+      "actual": 2006,
+      "body_sha256": "af4a2f24c6dcceb4247af0bc250c892a7240c6a69a1647a2da934f3fa1b3e606",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "84": {
+      "actual": 2079,
+      "body_sha256": "e073d77264c07b8b8dbfce74bc5dd0634ef2e404923da250aabd9665109931e7",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "85": {
+      "actual": 2007,
+      "body_sha256": "310cc9392413c74ed7f5d9637e04ea54f638b33a16df9c6d4b56e5a34a7f8790",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "86": {
+      "actual": 1994,
+      "body_sha256": "7187517fcc8c9435b431677f4a336d5f16bd2055fe9328c7af25858b4129998d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "87": {
+      "actual": 2002,
+      "body_sha256": "357e7b0fe66ccd24e21a8b463bdc2e981954192c102c826c0f772f633c3a815a",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "88": {
+      "actual": 2162,
+      "body_sha256": "6b934721f0a39c9be3d902b1065e70ffaa5cd0925ce0f94194da8a78717eb4f8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "89": {
+      "actual": 2150,
+      "body_sha256": "0a17cba6360f08e855f8ab3d52d3327062aaf508533c441557a3071aed1d07ee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "90": {
+      "actual": 2309,
+      "body_sha256": "3eb775981d44d98841acb1e9f3110a51b4b4de04b0f631b3c5ded0b4702303c8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "91": {
+      "actual": 2428,
+      "body_sha256": "86804a126ae02dbb83e82ea2022adbc8fbc1229bc5c777acdb724a61d2a92cb1",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "92": {
+      "actual": 2228,
+      "body_sha256": "406c9e9089eb9243e32d66774092a98935fd4693767a5d0b885915512402dc6f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
