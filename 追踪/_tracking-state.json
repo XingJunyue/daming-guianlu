@@ -461,7 +461,7 @@
       "planned_resolution_chapter": 95,
       "planted_chapter": 71,
       "status": "已埋",
-      "summary": "从生擒的东厂档头马进宝贴身内袋搜出的《两淮二十四万两解京盐银过关勘合》（盖南京户部清吏司与龙江关关防大印），对勘永丰盐栈残账坐实景宁七年十月十九日二十四万两假盐银装八艘官船顺江抵南京仪凤门外龙江关口，直指南京守备太监洗白黑银",
+      "summary": "从生擒的东厂档头马进宝贴身内袋搜出的《两淮二十四万两解京盐银过关勘合》（盖南京户部清吏司与龙江关关防大印），对勘永丰盐栈残账坐实景宁七年十月十九日二十四万两假盐银集中装入一艘三百料官银主船（另配七艘官盐大船护航）溯江抵南京仪凤门外龙江关口，直指南京守备太监洗白黑银",
       "updated_chapter": 71
     },
     "F015": {
@@ -477,7 +477,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 92,
   "schema_version": 4,
-  "state_revision": 180,
+  "state_revision": 181,
   "timeline": {
     "E001": {
       "characters": [
@@ -1633,7 +1633,7 @@
       ],
       "first_recorded_chapter": 71,
       "id": "E072",
-      "objective_fact": "苏珩从严守诚抄没公账支取每人二两赏赐二十名救火真灶户，随即拆验马进宝贴身官封，得盖南京户部清吏司与龙江关关防双印的《两淮二十四万两解京盐银过关勘合》（正式埋设F014）。对勘周德海抢出的半焦残账，坐实十月十九日两淮二十四万两假盐银装入八艘官盐大船过瓜洲入长江，现停泊南京仪凤门外龙江关口待洗白成解京正课。铁囚车内马进宝左肩重接戴重镣、左手抠铁栏狂笑供出权倾江南的南京守备太监乃洗银真老虎，并诅咒苏珩踏入南京必葬身十里秦淮河；苏珩命亲兵塞硬木核封其口押走，定明日坐船过江赴南京",
+      "objective_fact": "苏珩从严守诚抄没公账支取每人二两赏赐二十名救火真灶户，随即撬开漆黑铁盒查验紫铜验船牌与《交割总目》并拆验马进宝贴身官封，得盖南京户部清吏司与龙江关关防双印的《两淮二十四万两解京盐银过关勘合》（正式埋设F014）。对勘周德海抢出的半焦残账，坐实十月十九日两淮二十四万两假盐银集中装入一艘三百料官银主船（另配七艘官盐大船护航）过瓜洲溯江抵南京，现停泊南京仪凤门外龙江关口待洗白成解京正课。铁囚车内马进宝左肩重接戴重镣、左手抠铁栏狂笑供出权倾江南的南京守备太监乃洗银真老虎，并诅咒苏珩踏入南京必葬身十里秦淮河；苏珩命亲兵塞硬木核封其口押走，定明日坐船过江赴南京",
       "reader_knowledge": "读者已知F014龙江关过关勘合正式埋设、幕后大鱼为权倾江南的南京守备太监，扬州案收尾后明日启程赴南京",
       "reveal_chapter": 71,
       "reveal_status": "已揭示",
@@ -1650,7 +1650,7 @@
       ],
       "first_recorded_chapter": 72,
       "id": "E073",
-      "objective_fact": "十月二十九日午时，严守诚、吴文远、塞防咬舌木核的马进宝三犯在扬州数千百姓怒骂欢呼中由五十名扬州卫精锐骑兵与锦衣卫押解北上进京（三犯正式退场）；全套铁证（紫铜母版、三口双龙铁箱、画押供词与录口）及密疏八百里加急分递乾清宫与北镇抚司谢骁。申时聚福茶行内，左臂带伤留守两淮的卫青山赠苏珩指甲盖大小青铜扁铃，告知南京秦淮河畔夫子庙后街“老陈记油纸伞铺”门环挂铃敲三长两短系谢千户早年死桩。十月三十日辰时，官复原职的孙有才率上千真灶户于钞关码头送别；苏珩携周德海乘官船过瓜洲入长江向西南赴南京，巳时初与东下丝绸商船擦身，商船老大隔江大喊前日夜里（十月二十八日夜）南京仪凤门外长江口突发大风，两淮解京船队装着二十四万两官盐银的主官船竟“触礁沉江”，守备府与水师封江打捞却连银元宝影子都未捞着。第一段《扬州红印棺》圆满收官，正式切入第二段《留都沉船录》",
+      "objective_fact": "十月二十九日午时，严守诚、吴文远、塞防咬舌木核的马进宝三犯在扬州数千百姓怒骂欢呼中由五十名扬州卫精锐骑兵与锦衣卫押解北上进京（三犯正式退场）；全套铁证（紫铜母版、三口双龙铁箱、漆黑铁盒及盒内铜牌与《交割总目》、画押供词与录口）及密疏八百里加急分递乾清宫与北镇抚司谢骁。申时聚福茶行内，左臂带伤留守两淮的卫青山赠苏珩指甲盖大小青铜扁铃，告知南京秦淮河畔夫子庙后街“老陈记油纸伞铺”门环挂铃敲三长两短系谢千户早年死桩。十月三十日辰时，官复原职的孙有才率上千真灶户于钞关码头送别；苏珩携周德海乘官船过瓜洲入长江向西南赴南京，巳时初与东下丝绸商船擦身，商船老大隔江大喊前日夜里（十月二十八日夜）南京仪凤门外龙江关江面突发大风，两淮解京船队装着二十四万两官盐银的主官船竟“触礁沉江”，守备府与水师封江打捞却连银元宝影子都未捞着。第一段《扬州红印棺》圆满收官，正式切入第二段《留都沉船录》",
       "reader_knowledge": "读者已知扬州篇三犯押京退场、南京死桩“老陈记油纸伞铺”青铜扁铃在手，刚入长江便撞上二十四万两解京盐银主官船“触礁沉江”的南京守备府断尾杀局",
       "reveal_chapter": 72,
       "reveal_status": "已揭示",
@@ -1801,8 +1801,8 @@
       ],
       "first_recorded_chapter": 82,
       "id": "E083",
-      "objective_fact": "苏珩借老周空城计潜出驿馆，与陈九等乘孤舟经东水关突围，却遭东水关把总出卖，刚出城五里即撞上横江铁锁与火船埋伏。",
-      "reader_knowledge": "读者已知东水关内应反水，苏珩与陈九孤舟陷入秦淮火船铁锁绝境",
+      "objective_fact": "苏珩借老周空城计潜出驿馆，与陈九等乘孤舟经西水关突围，却遭西水关把总出卖，刚出城五里即撞上横江铁锁与火船埋伏。",
+      "reader_knowledge": "读者已知西水关内应反水，苏珩与陈九孤舟陷入秦淮火船铁锁绝境",
       "reveal_chapter": 82,
       "reveal_status": "已揭示",
       "story_time": "景宁七年十一月初三日戌时",
@@ -1966,70 +1966,6 @@
       "status": "borderline",
       "target": 2200
     },
-    "2": {
-      "actual": 2420,
-      "body_sha256": "00965afea5763f7b905fec705b77ddff451f56c08d172e585465e4f5c846eb6a",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
-    "3": {
-      "actual": 2396,
-      "body_sha256": "dfdb2d54ebc4c3cb2891ae7347ec5d80917afed0161a5ab8fb3c848481a2ed10",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
-    "4": {
-      "actual": 2363,
-      "body_sha256": "1a34eb23da18ac5dbb9e33ee5de3fb13d572ba2b7f2ba02b3322cd73d960201e",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
-    "5": {
-      "actual": 2194,
-      "body_sha256": "a3d02c49b1535645a1a586ed322f5b19a26552e10fa3c5375d1a7c1a0622251e",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
-    "6": {
-      "actual": 2242,
-      "body_sha256": "65b371a8fd429f25e27aea264cf09be6b9def98df1fce9935a156858a84f012b",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
-    "7": {
-      "actual": 2154,
-      "body_sha256": "7ea46eb87e182db9ad4a289bf40fafe0d689950d035790e60e4eb244fe21a59c",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
-    "8": {
-      "actual": 2333,
-      "body_sha256": "872b397d4d6f70e52f3d03d132756908c4e9adf535142df36d1039bf3934d231",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
-    "9": {
-      "actual": 2037,
-      "body_sha256": "f65b377552bc26e1fc46080dc41c51fc294014b0b41d43561d1a1f20ab2e2687",
-      "metric": "visible_chars_v1",
-      "resolution": "within_user_band",
-      "status": "internal_pass",
-      "target": 2200
-    },
     "10": {
       "actual": 2161,
       "body_sha256": "9919f24244133a37d4a72c47ceed37ae698341ca3ef46a7db7624b16ca447f35",
@@ -2105,6 +2041,14 @@
     "19": {
       "actual": 2459,
       "body_sha256": "f6dfdd405e6423d43f15069d61061ddb28e8cf3d0b32b6d8356471bd2e9f681d",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "2": {
+      "actual": 2420,
+      "body_sha256": "00965afea5763f7b905fec705b77ddff451f56c08d172e585465e4f5c846eb6a",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2190,6 +2134,14 @@
       "status": "internal_pass",
       "target": 2200
     },
+    "3": {
+      "actual": 2396,
+      "body_sha256": "dfdb2d54ebc4c3cb2891ae7347ec5d80917afed0161a5ab8fb3c848481a2ed10",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
     "30": {
       "actual": 2343,
       "body_sha256": "a32085c87f69e5fcafbf1cc175e27b88c3f0e6ce6ac7f2ae2eda8afd32734ba9",
@@ -2270,6 +2222,14 @@
       "status": "over",
       "target": 2200
     },
+    "4": {
+      "actual": 2363,
+      "body_sha256": "1a34eb23da18ac5dbb9e33ee5de3fb13d572ba2b7f2ba02b3322cd73d960201e",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
     "40": {
       "actual": 2513,
       "body_sha256": "36ffc2c4675c58af3efcfd1ba071670b95a0b29358c6a52e1922eb2b6c36d612",
@@ -2345,6 +2305,14 @@
     "49": {
       "actual": 2422,
       "body_sha256": "5ec1b5af0b23312837dbb75a131806433864386766938a463406b3d01874f408",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "5": {
+      "actual": 2194,
+      "body_sha256": "a3d02c49b1535645a1a586ed322f5b19a26552e10fa3c5375d1a7c1a0622251e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2430,6 +2398,14 @@
       "status": "borderline",
       "target": 2200
     },
+    "6": {
+      "actual": 2242,
+      "body_sha256": "65b371a8fd429f25e27aea264cf09be6b9def98df1fce9935a156858a84f012b",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
     "60": {
       "actual": 2276,
       "body_sha256": "bee85a92d57f1d40d3cdc46cfdd7734b118f3659d106ddfaecc6f74971de32c9",
@@ -2510,6 +2486,14 @@
       "status": "borderline",
       "target": 2200
     },
+    "7": {
+      "actual": 2154,
+      "body_sha256": "7ea46eb87e182db9ad4a289bf40fafe0d689950d035790e60e4eb244fe21a59c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
     "70": {
       "actual": 2033,
       "body_sha256": "99a954cb9ffd4ef626de7dabe86fc56154725e2741f5c7f5b3dd29b311bd2550",
@@ -2519,24 +2503,24 @@
       "target": 2200
     },
     "71": {
-      "actual": 2303,
-      "body_sha256": "d08a8dc0ce19badbbf56db707d2502d2a15dc626662566b956cc580627ecf206",
+      "actual": 2315,
+      "body_sha256": "3e73a3d67ef3d6ee40843470da17c535a78f0681c0932f86e5d54dc7f466bce9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "72": {
-      "actual": 2352,
-      "body_sha256": "f714e54ca4be10fea243edd65ea80f18ce044bf49974dd1ef9aaa3f411f4601e",
+      "actual": 2375,
+      "body_sha256": "4d97c239ae8b00b48ed8d4842a6181580cbb61dc5c6fd19fe4747cbb69dda0ca",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "73": {
-      "actual": 2292,
-      "body_sha256": "5b44eaa063cf0cae25471487a0e2728b8eb35b4cb607c67af6fd77af285912c3",
+      "actual": 2324,
+      "body_sha256": "20bed514a6dd94f7bff35e191a444c42af4e3a0b8fce6b4ffca375cbc230a386",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2590,6 +2574,14 @@
       "status": "internal_pass",
       "target": 2200
     },
+    "8": {
+      "actual": 2333,
+      "body_sha256": "872b397d4d6f70e52f3d03d132756908c4e9adf535142df36d1039bf3934d231",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
     "80": {
       "actual": 2042,
       "body_sha256": "ecf90afb361bf0a0369425ab375e0e15a03f721af949c02c3d1f4402b04c701a",
@@ -2600,7 +2592,7 @@
     },
     "81": {
       "actual": 2097,
-      "body_sha256": "ae1ddcf57e4d0eae679772022eef08f218b8ea87677a3dbd3d46e1f411f5c955",
+      "body_sha256": "af09072b0bf57c06572a9e35ca5ea3edefb7145959bccde6107111ae9694450f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2608,7 +2600,7 @@
     },
     "82": {
       "actual": 2001,
-      "body_sha256": "51dd6e0d27da84df2811676e3e4bf27ee3d5923b62fce70727727ece7b0643b8",
+      "body_sha256": "ee9c54bee0b2532dbfe4e63cc5192fbc005e919f690d299e49b2606850ad93a2",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2616,7 +2608,7 @@
     },
     "83": {
       "actual": 2006,
-      "body_sha256": "af4a2f24c6dcceb4247af0bc250c892a7240c6a69a1647a2da934f3fa1b3e606",
+      "body_sha256": "16533a74149687ced9dc6ab12e7ea5c07522316a64581e8447d130a1fc7910eb",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2632,7 +2624,7 @@
     },
     "85": {
       "actual": 2007,
-      "body_sha256": "310cc9392413c74ed7f5d9637e04ea54f638b33a16df9c6d4b56e5a34a7f8790",
+      "body_sha256": "83d9d3acae302fbc5a9510ac9c5730943d4aabef75cd3788f7a5dc567e6241b1",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2648,7 +2640,7 @@
     },
     "87": {
       "actual": 2001,
-      "body_sha256": "cb5e545aa103efda38ef1fc7f2bb537ae63502783c2baad9b7762f93a483baa7",
+      "body_sha256": "f694fc5735cf2a887c0a8f796d863f3a7b079abee8889282457b3b6affdddcad",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2656,7 +2648,7 @@
     },
     "88": {
       "actual": 2162,
-      "body_sha256": "6b934721f0a39c9be3d902b1065e70ffaa5cd0925ce0f94194da8a78717eb4f8",
+      "body_sha256": "6b4d96cc18af17db481da94e2a0725a3a82c7b6474413f1c976210e27724558e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2665,6 +2657,14 @@
     "89": {
       "actual": 2150,
       "body_sha256": "0a17cba6360f08e855f8ab3d52d3327062aaf508533c441557a3071aed1d07ee",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "9": {
+      "actual": 2037,
+      "body_sha256": "f65b377552bc26e1fc46080dc41c51fc294014b0b41d43561d1a1f20ab2e2687",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
