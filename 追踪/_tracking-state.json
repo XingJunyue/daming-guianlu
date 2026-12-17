@@ -43,7 +43,7 @@
       "abilities_resources": [
         "扬州卫兵马"
       ],
-      "goal": "镇守扬州卫、看护仪真官盐、保障押解三犯与密折抵京",
+      "goal": "镇守扬州卫、看护仪真官盐、保障押解三犯与密疏抵京",
       "identity": "扬州卫指挥使（正三品武官）",
       "knowledge": [
         "扬州大案圆满结案"
@@ -248,7 +248,7 @@
         "刑狱人脉"
       ],
       "goal": "履新刑部提牢司主事，稳守京城刑狱线并照应周德海与苏珩后方",
-      "identity": "刑部提牢司主事（新升，原大理寺南牢白发老司狱）",
+      "identity": "刑部提牢司主事（新升，原刑部南牢白发老司狱）",
       "knowledge": [
         "十年旧冤彻底昭雪"
       ],
@@ -452,7 +452,7 @@
       "planned_resolution_chapter": 38,
       "planted_chapter": 30,
       "status": "已回收",
-      "summary": "苏珩当堂清水点墨验出三封跨月密信同砚加胶宿松烟墨氧化青晕一致，挥毫比对旧档戳穿“珩”字末笔回挑缺失，叠合陈伯庸与刘御史招供彻底撕碎伪造密信杀局",
+      "summary": "苏珩当堂清水点墨验出三封连日密信同砚加胶宿松烟墨氧化青晕一致，挥毫比对旧档戳穿“珩”字末笔回挑缺失，叠合陈伯庸与刘御史招供彻底撕碎伪造密信杀局",
       "updated_chapter": 38
     },
     "F014": {
@@ -477,7 +477,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 92,
   "schema_version": 4,
-  "state_revision": 179,
+  "state_revision": 180,
   "timeline": {
     "E001": {
       "characters": [
@@ -954,7 +954,7 @@
       ],
       "first_recorded_chapter": 30,
       "id": "E031",
-      "objective_fact": "早朝刘御史呈伪造“苏珩亲笔密信”弹劾，景宁帝震怒夺官下大理寺南牢限五日定谳；子夜判官簿首现主角本人五日死限血卷（至十月初四子时），苏珩凭【笔迹纸墨鉴伪专精】锁定伪造密信两大破绽",
+      "objective_fact": "早朝刘御史呈伪造“苏珩亲笔密信”弹劾，景宁帝震怒夺官下刑部南牢限五日定谳；子夜判官簿首现主角本人五日死限血卷（至十月初四子时），苏珩凭【笔迹纸墨鉴伪专精】锁定伪造密信两大破绽",
       "reader_knowledge": "第二段《幽灵漕船》收官，第三段《京城反杀，扳倒镇远侯府》五日死限自救反杀正式拉开大幕",
       "reveal_chapter": 30,
       "reveal_status": "已揭示",
@@ -1650,7 +1650,7 @@
       ],
       "first_recorded_chapter": 72,
       "id": "E073",
-      "objective_fact": "十月二十九日午时，严守诚、吴文远、塞防咬舌木核的马进宝三犯在扬州数千百姓怒骂欢呼中由五十名扬州卫精锐骑兵与锦衣卫押解北上进京（三犯正式退场）；全套铁证（紫铜母版、三口双龙铁箱、画押供词与录口）及密折八百里加急分递乾清宫与北镇抚司谢骁。申时聚福茶行内，左臂带伤留守两淮的卫青山赠苏珩指甲盖大小青铜扁铃，告知南京秦淮河畔夫子庙后街“老陈记油纸伞铺”门环挂铃敲三长两短系谢千户早年死桩。十月三十日辰时，官复原职的孙有才率上千真灶户于钞关码头送别；苏珩携周德海乘官船过瓜洲入长江向西南赴南京，巳时初与东下丝绸商船擦身，商船老大隔江大喊前日夜里（十月二十八日夜）南京仪凤门外长江口突发大风，两淮解京船队装着二十四万两官盐银的主官船竟“触礁沉江”，守备府与水师封江打捞却连银元宝影子都未捞着。第一段《扬州红印棺》圆满收官，正式切入第二段《留都沉船录》",
+      "objective_fact": "十月二十九日午时，严守诚、吴文远、塞防咬舌木核的马进宝三犯在扬州数千百姓怒骂欢呼中由五十名扬州卫精锐骑兵与锦衣卫押解北上进京（三犯正式退场）；全套铁证（紫铜母版、三口双龙铁箱、画押供词与录口）及密疏八百里加急分递乾清宫与北镇抚司谢骁。申时聚福茶行内，左臂带伤留守两淮的卫青山赠苏珩指甲盖大小青铜扁铃，告知南京秦淮河畔夫子庙后街“老陈记油纸伞铺”门环挂铃敲三长两短系谢千户早年死桩。十月三十日辰时，官复原职的孙有才率上千真灶户于钞关码头送别；苏珩携周德海乘官船过瓜洲入长江向西南赴南京，巳时初与东下丝绸商船擦身，商船老大隔江大喊前日夜里（十月二十八日夜）南京仪凤门外长江口突发大风，两淮解京船队装着二十四万两官盐银的主官船竟“触礁沉江”，守备府与水师封江打捞却连银元宝影子都未捞着。第一段《扬州红印棺》圆满收官，正式切入第二段《留都沉船录》",
       "reader_knowledge": "读者已知扬州篇三犯押京退场、南京死桩“老陈记油纸伞铺”青铜扁铃在手，刚入长江便撞上二十四万两解京盐银主官船“触礁沉江”的南京守备府断尾杀局",
       "reveal_chapter": 72,
       "reveal_status": "已揭示",
@@ -1984,7 +1984,7 @@
     },
     "4": {
       "actual": 2363,
-      "body_sha256": "59ed45fa6fe57d6149a09ea6dddd7c1c73919726d328318bf441af283bece559",
+      "body_sha256": "1a34eb23da18ac5dbb9e33ee5de3fb13d572ba2b7f2ba02b3322cd73d960201e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2024,7 +2024,7 @@
     },
     "9": {
       "actual": 2037,
-      "body_sha256": "a84b0f26237b5490494295cc48c994d99a8ed1ee3185ce634b94ec31e6211dbb",
+      "body_sha256": "f65b377552bc26e1fc46080dc41c51fc294014b0b41d43561d1a1f20ab2e2687",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2087,8 +2087,8 @@
       "target": 2200
     },
     "17": {
-      "actual": 2230,
-      "body_sha256": "bcd9bebbb2b4a2f6d21927f4384fb16d6b7e99b21ecf1bb0a7a9d8884cddd1c0",
+      "actual": 2227,
+      "body_sha256": "bfc5670e1d68eaa8e7c4ecd977dd779795de7b0b9ee0005f031c15bca96b8d85",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2104,7 +2104,7 @@
     },
     "19": {
       "actual": 2459,
-      "body_sha256": "3d65789bc13cfd835438b9ab4670e78ccff34286b33b6dae6ce3aef31228babf",
+      "body_sha256": "f6dfdd405e6423d43f15069d61061ddb28e8cf3d0b32b6d8356471bd2e9f681d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2176,7 +2176,7 @@
     },
     "28": {
       "actual": 2013,
-      "body_sha256": "0af547dff4b16f09313d3425694a0fdc70cae8725bc9d91482cb772956feefe4",
+      "body_sha256": "32299a31b8770bf86455ee54b05d42dcbd03d34b84a71cfd1324227bc8fe8212",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2192,7 +2192,7 @@
     },
     "30": {
       "actual": 2343,
-      "body_sha256": "bb04a57a510a4d6dc21ccd44ce5d62eb447067b8ff871d16041e0badd89a7161",
+      "body_sha256": "a32085c87f69e5fcafbf1cc175e27b88c3f0e6ce6ac7f2ae2eda8afd32734ba9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2479,8 +2479,8 @@
       "target": 2200
     },
     "66": {
-      "actual": 2168,
-      "body_sha256": "04a7111b6983bee9cd38b623062440abe870512de92f0b40552ea5c34ad076ab",
+      "actual": 2181,
+      "body_sha256": "b8b08ae531a4513307556f58e8b9bd86bdb4d037c69a1ba78421ee3413e2b2d6",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2647,8 +2647,8 @@
       "target": 2200
     },
     "87": {
-      "actual": 2002,
-      "body_sha256": "357e7b0fe66ccd24e21a8b463bdc2e981954192c102c826c0f772f633c3a815a",
+      "actual": 2001,
+      "body_sha256": "cb5e545aa103efda38ef1fc7f2bb537ae63502783c2baad9b7762f93a483baa7",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
