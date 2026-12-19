@@ -398,10 +398,12 @@ def check_handover_alignment(
             if not stripped.startswith("- "):
                 continue
 
-            # Case A: Rear-guard grouped lines (e.g. 京城留守线 / 扬州留守线)
+            # Case A: Rear-guard grouped lines (e.g. 京城留守线 / 扬州留守线 / 留都与扬州留守线)
             if "留守线" in stripped:
-                is_beijing = "京城留守线" in stripped
-                is_yangzhou = "扬州留守线" in stripped
+                header = stripped.split("：", 1)[0] if "：" in stripped else stripped
+                is_beijing = "京城" in header
+                is_nanjing = ("留都" in header) or ("南京" in header)
+                is_yangzhou = "扬州" in header
                 for m_entry in re.finditer(r"\*\*([^*]+)\*\*(?:（([^）]*)）)?", stripped):
                     raw_name = m_entry.group(1).strip()
                     paren = (m_entry.group(2) or "").strip()
@@ -410,11 +412,20 @@ def check_handover_alignment(
                         continue
                     c = characters[canonical]
                     j_loc = c.get("location", "")
-                    if is_beijing and "京城" not in j_loc:
+                    if is_beijing and not (is_nanjing or is_yangzhou) and "京城" not in j_loc:
                         errors.append(
                             f"[位置漂移] 写作交接.md 将「{canonical}({raw_name})」归入京城留守线，但 JSON 位置为「{j_loc}」"
                         )
-                    if is_yangzhou and not any(k in j_loc for k in ("扬州", "两淮", "仪真")):
+                    elif is_nanjing and is_yangzhou:
+                        if not any(k in j_loc for k in ("南京", "留都", "扬州", "两淮", "仪真")):
+                            errors.append(
+                                f"[位置漂移] 写作交接.md 将「{canonical}({raw_name})」归入留都与扬州留守线，但 JSON 位置为「{j_loc}」"
+                            )
+                    elif is_nanjing and not any(k in j_loc for k in ("南京", "留都")):
+                        errors.append(
+                            f"[位置漂移] 写作交接.md 将「{canonical}({raw_name})」归入留都留守线，但 JSON 位置为「{j_loc}」"
+                        )
+                    elif is_yangzhou and not any(k in j_loc for k in ("扬州", "两淮", "仪真")):
                         errors.append(
                             f"[位置漂移] 写作交接.md 将「{canonical}({raw_name})」归入扬州留守线，但 JSON 位置为「{j_loc}」"
                         )
