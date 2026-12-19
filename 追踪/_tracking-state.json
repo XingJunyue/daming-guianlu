@@ -456,12 +456,48 @@
       "status": "已埋",
       "summary": "十一月初六夜京城幕后大人物放灰鸽警告高禄“断尾自保，敢吐半字，徽州灭门”；高禄第94章断臂交出《解京盐银暗册》指向户部清吏司与刑部旧党，却刻意裁去最顶层三成去向一页，死捂内廷司礼监掌印真身",
       "updated_chapter": 94
+    },
+    "F019": {
+      "id": "F019",
+      "importance": "中",
+      "planned_resolution_chapter": 95,
+      "planted_chapter": 67,
+      "status": "已回收",
+      "summary": "严守诚暖手铜炉底座暗格起出的焦边银号飞票残纸（江涛托鼎水纹笺指向南京夫子庙官办大银号与龙江关洗银暗线），已随第93章起获高禄朱笔洗银密令与二十四万两真盐银、第94章起获《解京盐银暗册》及F014核销彻底闭环",
+      "updated_chapter": 94
+    },
+    "F020": {
+      "id": "F020",
+      "importance": "高",
+      "planned_resolution_chapter": 95,
+      "planted_chapter": 71,
+      "status": "已回收",
+      "summary": "马进宝临押供出的南京守备太监洗白黑银暗道与十里秦淮河葬身诅咒，已随苏珩秦淮血战脱险、第93章铁证坐实高禄剥袍上枷入狱及第94章起出《解京盐银暗册》彻底瓦解回收",
+      "updated_chapter": 93
+    },
+    "F021": {
+      "id": "F021",
+      "importance": "中",
+      "planned_resolution_chapter": 82,
+      "planted_chapter": 72,
+      "status": "已回收",
+      "summary": "卫青山离别前交付的指甲盖大小青铜扁铃暗记（赴南京秦淮河畔夫子庙后街“老陈记油纸伞铺”挂门环敲三长两短可启谢骁留都死桩）；已于第76章成功启用并接头北镇抚司留都死桩独眼陈九",
+      "updated_chapter": 76
+    },
+    "F022": {
+      "id": "F022",
+      "importance": "高",
+      "planned_resolution_chapter": 95,
+      "planted_chapter": 72,
+      "status": "已回收",
+      "summary": "仪凤门外龙江关两淮解京二十四万两官盐银主官船离奇“触礁沉江”疑案，经第90章江底捞鞘、第92章当堂劈鞘现外银内铅与青铜范模铁证，并由第93章突袭守备府内库偏殿夹墙起获四十八口共二十四万两足色真盐银彻底回收",
+      "updated_chapter": 93
     }
   },
   "imported_through_chapter": 0,
   "last_committed_chapter": 100,
   "schema_version": 4,
-  "state_revision": 189,
+  "state_revision": 190,
   "timeline": {
     "E001": {
       "characters": [
