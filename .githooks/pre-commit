@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# 可选本地提交前门禁：执行 `git config core.hooksPath .githooks` 即可启用
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+python3 "${REPO_ROOT}/scripts/check_ledger_sync.py" --root "${REPO_ROOT}"
