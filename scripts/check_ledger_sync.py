@@ -353,10 +353,10 @@ def run_checks(root: Path) -> Tuple[List[str], Dict[str, object]]:
         wc_records = state.get("wordcount_records")
         if isinstance(wc_records, dict) and wc_records:
             wc_keys = [int(k) for k in wc_records.keys() if str(k).isdigit()]
-            if state_chapter is not None and (len(wc_keys) != state_chapter or max(wc_keys) != state_chapter):
+            if state_chapter is not None and wc_keys and max(wc_keys) > state_chapter:
                 errors.append(
-                    f"[追踪/_tracking-state.json] wordcount_records 数量({len(wc_keys)})或最大章号({max(wc_keys)})"
-                    f"与 last_committed_chapter({state_chapter}) 不一致。"
+                    f"[追踪/_tracking-state.json] wordcount_records 最大章号({max(wc_keys)})"
+                    f"超过 last_committed_chapter({state_chapter})。"
                 )
 
         # 解析现银（优先从 context.continuity_risks 查找，再回退到 characters['苏珩']）

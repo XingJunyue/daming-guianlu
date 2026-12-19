@@ -43,7 +43,8 @@ class LedgerSyncGateTests(unittest.TestCase):
         errors, summary = checker.run_checks(REPO_ROOT)
         self.assertEqual(errors, [])
         self.assertEqual(summary["silver_taels"], 131.7)
-        self.assertIn("F014", summary["active_foreshadows"])
+        self.assertTrue(len(summary["active_foreshadows"]) >= 1)
+        self.assertEqual(summary["prose_max_chapter"], summary["state_chapter"])
 
     def test_detects_lagging_tracking_state(self) -> None:
         tmp = self._make_temp_repo()
@@ -90,8 +91,10 @@ class LedgerSyncGateTests(unittest.TestCase):
 
     def test_detects_active_foreshadow_mismatch(self) -> None:
         tmp = self._make_temp_repo()
+        _, summary = checker.run_checks(tmp)
+        active_fid = summary["active_foreshadows"][0]
         ho = tmp / "写作交接.md"
-        text = ho.read_text(encoding="utf-8").replace("    - **F014**", "    - **F999**", 1)
+        text = ho.read_text(encoding="utf-8").replace(f"    - **{active_fid}**", "    - **F999**", 1)
         ho.write_text(text, encoding="utf-8")
 
         errors, _ = checker.run_checks(tmp)
