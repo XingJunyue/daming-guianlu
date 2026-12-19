@@ -210,12 +210,12 @@
       "abilities_resources": [
         "都察院职权"
       ],
-      "goal": "完成镇远侯府查抄造册复命",
+      "goal": "留守京城都察院，稳守言路与朝堂后方策应",
       "identity": "都察院监察御史赵明诚（正七品，青袍）",
       "knowledge": [
         "镇远侯府抄没完毕（不知密室江南残页）"
       ],
-      "location": "京城·镇远侯府门楼",
+      "location": "京城·都察院",
       "open_threads": [
         "留守京城都察院"
       ],
@@ -224,7 +224,7 @@
         "徐秉文（同僚）",
         "谢骁（盟友）"
       ],
-      "state": "监抄井然有序，声望大振"
+      "state": "镇远侯府查抄复命已毕，留守京城都察院坐镇后方"
     },
     "陈九": {
       "abilities_resources": [
@@ -461,7 +461,7 @@
   "imported_through_chapter": 0,
   "last_committed_chapter": 100,
   "schema_version": 4,
-  "state_revision": 189,
+  "state_revision": 190,
   "timeline": {
     "E001": {
       "characters": [
