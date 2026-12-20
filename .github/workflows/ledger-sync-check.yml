@@ -20,5 +20,11 @@ jobs:
       - name: Run read-only ledger sync check
         run: python3 scripts/check_ledger_sync.py
 
-      - name: Run ledger sync check unit tests
-        run: python3 -m unittest -v scripts/test_check_ledger_sync.py
+      - name: Run incremental ledger sync validator
+        run: python3 scripts/ledger_sync.py validate
+
+      - name: Run character snapshot freshness check
+        run: python3 .agents/skills/daming-guianlu-writing/scripts/check_character_snapshots.py
+
+      - name: Run unit tests
+        run: python3 -m unittest -v scripts/test_check_ledger_sync.py tests/test_ledger_sync.py
