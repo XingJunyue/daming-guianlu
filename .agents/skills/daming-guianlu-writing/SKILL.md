@@ -24,6 +24,7 @@ description: Book-local writing rules, character voice cards, hard boundaries, a
 
 ## 三、双账本单源防漂移铁律
 以 `追踪/_tracking-state.json` 为唯一事实源。每章提交追踪时，**凡在 `写作交接.md` 中变更了位置、状态或目标的角色（即使本章未出场，如暗中望风的周德海、幕后调度的何镇江、筹备水路封江的谢骁）**，必须在同章 `character_snapshots` 中同步更新完整快照，杜绝 `写作交接.md` 与 `追踪/角色状态/*.md` 互相打架。
+- **云端增量同步规范**：云端会话完稿后**严禁直接重写**超长文件 `追踪/_tracking-state.json` 或 `写作交接.md`，仅需按 `.story/delta-schema.json` 写入不超过 5 KB 的单章增量文件 `.story/pending/第NNN章.json`，随后由本地或 CI 运行 `python3 scripts/ledger_sync.py sync` 合并、重渲染 `追踪/` 派生视图、安全追加 `写作交接.md` 并归档增量文件；开写新章前先运行 `python3 scripts/ledger_sync.py validate` 确认全账本零漂移。
 
 ## 四、核心角色声线卡（严禁千人一腔）
 - **苏珩**：平淡克制、抓数字与物证、嘴上常留三分余地（“大人说得是，只是这尸格上差了两个时辰，下官不敢乱画押”），私下对老周等自己人护短实在。

@@ -1,0 +1,212 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Daming Guianlu Per-Chapter Ledger Delta",
+  "description": "Compact per-chapter incremental state delta written by cloud or local sessions to .story/pending/第NNN章.json (< 5 KB) and merged by scripts/ledger_sync.py into 追踪/_tracking-state.json, derived 追踪/ markdown files, and 写作交接.md.",
+  "type": "object",
+  "required": [
+    "delta_version",
+    "chapter",
+    "title",
+    "story_time",
+    "scene",
+    "summary",
+    "next_chapter_commitment",
+    "handover_row"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "delta_version": {
+      "type": "integer",
+      "const": 1,
+      "description": "Delta schema version (currently 1)."
+    },
+    "chapter": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Chapter number being committed (must equal last_committed_chapter + 1 when synced)."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Chapter title without the '第NNN章' prefix (e.g. '弃车保帅，夹墙起银')."
+    },
+    "volume": {
+      "type": "string",
+      "description": "Optional volume name override (e.g. '第二卷'). Defaults to existing context.position.volume."
+    },
+    "volume_start_chapter": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Optional volume start chapter override. Defaults to existing context.position.volume_start_chapter."
+    },
+    "story_time": {
+      "type": "string",
+      "minLength": 1,
+      "description": "In-story timestamp at end of chapter (e.g. '景宁七年十一月初九日申时初')."
+    },
+    "scene": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Primary scene / location at end of chapter."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Concise chapter outcome summary used in 追踪/逐章记录/第NNN章.md and context.recent_chapters."
+    },
+    "next_chapter_commitment": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Hook / commitment for the next chapter."
+    },
+    "wordcount_target": {
+      "type": "integer",
+      "minimum": 100,
+      "default": 2200,
+      "description": "Target visible character count for wordcount_records (defaults to 2200)."
+    },
+    "handover_row": {
+      "type": "object",
+      "required": ["facts", "knowledge_boundary", "foreshadow_hooks"],
+      "additionalProperties": false,
+      "description": "Single row appended to 写作交接.md table without touching historical rows.",
+      "properties": {
+        "facts": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Column 2: 新增/变更的客观事实"
+        },
+        "knowledge_boundary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Column 3: 在场与未在场角色知情边界"
+        },
+        "foreshadow_hooks": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Column 4: 后续依赖伏笔"
+        }
+      }
+    },
+    "character_updates": {
+      "type": "object",
+      "description": "Map of character name -> partial or full snapshot fields to merge into _tracking-state.json characters[name].",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "role_tier": {
+            "type": "string",
+            "default": "核心",
+            "description": "Tier tag shown in 追踪/逐章记录/第NNN章.md (e.g. '核心' or '临时')."
+          },
+          "change_note": {
+            "type": "string",
+            "description": "One-line chapter change note for 追踪/逐章记录/第NNN章.md."
+          },
+          "identity": { "type": "string" },
+          "location": { "type": "string" },
+          "state": { "type": "string" },
+          "goal": { "type": "string" },
+          "abilities_resources": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "relationships": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "knowledge": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "open_threads": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "retired_characters": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Characters formally exiting the active roster (removed from characters, active_character_names, and 追踪/角色状态/)."
+    },
+    "timeline_events": {
+      "type": "array",
+      "description": "New or updated timeline events to merge into _tracking-state.json timeline.",
+      "items": {
+        "type": "object",
+        "required": ["id", "story_time", "objective_fact", "reader_knowledge"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^E\\d{3,}$"
+          },
+          "story_time": { "type": "string", "minLength": 1 },
+          "characters": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "objective_fact": { "type": "string", "minLength": 1 },
+          "reader_knowledge": { "type": "string", "minLength": 1 },
+          "reveal_status": {
+            "type": "string",
+            "enum": ["已揭示", "未揭示"],
+            "default": "已揭示"
+          },
+          "reveal_chapter": {
+            "type": ["integer", "null"]
+          }
+        }
+      }
+    },
+    "foreshadow_updates": {
+      "type": "array",
+      "description": "New or updated foreshadowing entries to merge into _tracking-state.json foreshadow.",
+      "items": {
+        "type": "object",
+        "required": ["id", "status", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^F\\d{3,}$"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["已埋", "已回收", "已废弃"]
+          },
+          "summary": { "type": "string", "minLength": 1 },
+          "importance": {
+            "type": "string",
+            "enum": ["高", "中", "低"],
+            "default": "高"
+          },
+          "planted_chapter": { "type": "integer", "minimum": 1 },
+          "planned_resolution_chapter": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "continuity_risks": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Optional full replacement for context.continuity_risks."
+    },
+    "continuity_constraints_log": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Optional entries printed under '## 连贯性约束' in 追踪/逐章记录/第NNN章.md."
+    },
+    "retirements_log": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Optional entries printed under '## 本章退役登记' in 追踪/逐章记录/第NNN章.md."
+    },
+    "handover_progress_note": {
+      "type": "string",
+      "description": "Optional parenthetical note for the '当前进度' line in 写作交接.md."
+    }
+  }
+}

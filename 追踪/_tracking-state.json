@@ -2840,6 +2840,70 @@
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
+    },
+    "93": {
+      "actual": 2413,
+      "body_sha256": "f56c93e1c9b2117846f60012754c52191ddbb570b08b2ec08ab369efd34ecdf8",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "94": {
+      "actual": 2419,
+      "body_sha256": "ca82a781484bbf5bb62a2a3f115e0814cd6c78b33bcbf6bea5983b596f0e1261",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "95": {
+      "actual": 2221,
+      "body_sha256": "32ef3115ef316e768daf7e495591f79a90b3c7e3fa380c94a7d1c49d1663f78c",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "96": {
+      "actual": 2449,
+      "body_sha256": "db6bfb739da24da0e2b853ebbefaa79dfbb00e29e904761fa55c75e0b491faf4",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "97": {
+      "actual": 2196,
+      "body_sha256": "3bc52c36351906a9ce1dc7a0876592edd3d262d259301c803c4d0c88dbc44b74",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "98": {
+      "actual": 2056,
+      "body_sha256": "180a1b073d17c8746de16629750a724565d77c91f468c391a380945f6bbf85d5",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "99": {
+      "actual": 2241,
+      "body_sha256": "1b5ce56e9aa7739d2a0bca7b44d23ca0753f80c4ca7356259ed6a27c0ce88335",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
+    },
+    "100": {
+      "actual": 2296,
+      "body_sha256": "bc2f460e21fffd873a130682db491d1d8b522375d622cee55cd1776001b8b843",
+      "metric": "visible_chars_v1",
+      "resolution": "within_user_band",
+      "status": "internal_pass",
+      "target": 2200
     }
   }
 }
