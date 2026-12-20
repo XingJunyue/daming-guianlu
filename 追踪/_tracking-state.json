@@ -2435,7 +2435,7 @@
     },
     "102": {
       "actual": 2320,
-      "body_sha256": "9f66728d484ccddfd1ba8fe2a6924497ee8b9f7a0080a9086efa75947c221997",
+      "body_sha256": "426da7e3092b2cf570faf51300b6305d7ac9c2dc2fb6c3b09ed304892b576922",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2443,7 +2443,7 @@
     },
     "103": {
       "actual": 2283,
-      "body_sha256": "29715591fe366a4c5352c42c357ca61462bc588159b7436045f5c9df47518fc4",
+      "body_sha256": "ecbddab175609541c1dd662d8abe525f91467dae992c723997aef243cc9e5288",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2515,7 +2515,7 @@
     },
     "111": {
       "actual": 2175,
-      "body_sha256": "80b941737aba8e305abc214c486bc9fe31daa26431f2d38223da96b40bd64dbc",
+      "body_sha256": "f65d702bfce452486e069b38314901d998a5d014f6756c782dc37f8dbd8716d3",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2523,7 +2523,7 @@
     },
     "112": {
       "actual": 2031,
-      "body_sha256": "c02d4e5033c89819adf4abae7a5a8e9e8913e4c848d51cdcaa2e55a2f478fc86",
+      "body_sha256": "2ae869cd85d605902d41fe7ab55f7531f8d9ee226ded6b3e8d735cabc1b064a1",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2547,7 +2547,7 @@
     },
     "115": {
       "actual": 2029,
-      "body_sha256": "47e353e7c62dfa86d60241851bc56506d552f95111dd863ee789a494f344838b",
+      "body_sha256": "c541cf595023d6551711cdd394ea23c975ed983f4b1d856c06ebeaf98dbf53dc",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2571,7 +2571,7 @@
     },
     "118": {
       "actual": 2003,
-      "body_sha256": "ab8ef5d1a7c855ca6bc5ffd12cfbd54d87d56253b3b0d9c968ec58b24cfa27ad",
+      "body_sha256": "4f39b7324a117eaa768c60019f3ec15214713d285b36a133a2f03b715a0b18fc",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
