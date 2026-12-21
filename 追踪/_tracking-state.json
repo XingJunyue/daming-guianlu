@@ -2164,8 +2164,8 @@
       ],
       "first_recorded_chapter": 99,
       "id": "E100",
-      "objective_fact": "苏珩与沈砚秋在林敬之书房勘破八字血书三大死穴（离地五尺三寸远超四尺九寸驼背死者、无溅血且浓淡均匀、西洋水晶镜验出“珩”字末笔竖钩血痂带黑皮手套针脚压纹）；周德海验尸后掀布指出林敬之并非前夜身亡，早在七八天前便已死去。",
-      "reader_knowledge": "八字血书被彻底证伪为戴黑皮手套凶手伪造，且周德海抛出林敬之死于七八天前的致命反转。",
+      "objective_fact": "苏珩与沈砚秋在林敬之书房勘破八字血书三大死穴（离地五尺三寸远超四尺九寸驼背死者、无溅血且浓淡均匀、西洋水晶镜验出“珩”字末笔竖钩血痂带厚皮手套针脚压纹）；周德海验尸后掀布指出林敬之并非前夜身亡，早在七八天前便已死去。",
+      "reader_knowledge": "八字血书被彻底证伪为戴厚皮手套凶手伪造，且周德海抛出林敬之死于七八天前的致命反转。",
       "reveal_chapter": 99,
       "reveal_status": "已揭示",
       "story_time": "景宁七年十一月二十日辰时末",
@@ -2848,7 +2848,7 @@
     },
     "100": {
       "actual": 2296,
-      "body_sha256": "bc2f460e21fffd873a130682db491d1d8b522375d622cee55cd1776001b8b843",
+      "body_sha256": "6a7c3e74ad9e065ebe9a50676db715e61b9a00b8c561aa2fba0d0fa40dc56341",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3735,8 +3735,8 @@
       "target": 2200
     },
     "75": {
-      "actual": 2187,
-      "body_sha256": "35a74bfa8b5069e4a49d49c2b4c79effdda52b85a0100e1b95ab9f1296e05232",
+      "actual": 2190,
+      "body_sha256": "9dd6f554136238e80d17aaecb4aeb100cf5c36f35e626e4a65b451a1b0367a14",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3768,7 +3768,7 @@
     },
     "79": {
       "actual": 2067,
-      "body_sha256": "665a2480b6e0022027459d46209a948c252545969ed4738350a7b9a1883f1363",
+      "body_sha256": "c2a4d06a8aa8ea9be413c134970d1a0a81fc7bb61b7d69fe4401bb42b96c6502",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3800,7 +3800,7 @@
     },
     "82": {
       "actual": 2001,
-      "body_sha256": "43ba0a29a97d38456dc3d2de0709669d5164b107dd6d854910c2f27ca6fa188f",
+      "body_sha256": "94ca567bca70187300bd49e57f8e4b5c3fb6f2679146efb7935cc526dca2a5d0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3823,8 +3823,8 @@
       "target": 2200
     },
     "85": {
-      "actual": 2007,
-      "body_sha256": "83d9d3acae302fbc5a9510ac9c5730943d4aabef75cd3788f7a5dc567e6241b1",
+      "actual": 2012,
+      "body_sha256": "09232d0e358b25d213818a6efbb34c9d458c90806f7395703aac4322dd95a86e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3904,15 +3904,15 @@
     },
     "94": {
       "actual": 2419,
-      "body_sha256": "ca82a781484bbf5bb62a2a3f115e0814cd6c78b33bcbf6bea5983b596f0e1261",
+      "body_sha256": "08470c8d7f2f04897eb9f4d5dc984a86690608588298d97ea776cbf6684f8301",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "95": {
-      "actual": 2221,
-      "body_sha256": "32ef3115ef316e768daf7e495591f79a90b3c7e3fa380c94a7d1c49d1663f78c",
+      "actual": 2303,
+      "body_sha256": "2397dd3a34a6560341da49064d33220dac7a4cdbfa696ebe078ffdd68fbf312c",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3920,7 +3920,7 @@
     },
     "96": {
       "actual": 2449,
-      "body_sha256": "db6bfb739da24da0e2b853ebbefaa79dfbb00e29e904761fa55c75e0b491faf4",
+      "body_sha256": "47ac692d46f2d76b4a58461b2555bb71729cf8dd4938a7d599756cc8d25ba44e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3935,8 +3935,8 @@
       "target": 2200
     },
     "98": {
-      "actual": 2056,
-      "body_sha256": "180a1b073d17c8746de16629750a724565d77c91f468c391a380945f6bbf85d5",
+      "actual": 2045,
+      "body_sha256": "49383cb48e7856dafc12c5ae582fd8722c2247a79b7dbf6fe10cd057a2d3e5d1",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3944,7 +3944,7 @@
     },
     "99": {
       "actual": 2241,
-      "body_sha256": "1b5ce56e9aa7739d2a0bca7b44d23ca0753f80c4ca7356259ed6a27c0ce88335",
+      "body_sha256": "0c99eff4dc3c18aaddc6cdbd8e3e68506cb73cfccab7b095314bc43ab605a2d9",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
