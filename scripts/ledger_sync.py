@@ -705,6 +705,7 @@ def apply_delta_to_state(
             chars[cname] = rec
             if cname not in active_names:
                 active_names.append(cname)
+        prev_identity = rec.get("identity", "")
         for field in (
             "identity",
             "location",
@@ -717,6 +718,22 @@ def apply_delta_to_state(
         ):
             if field in upd:
                 rec[field] = copy.deepcopy(upd[field])
+
+        status_text = f"{upd.get('identity', '')} {upd.get('state', '')}"
+        identity_changed = "identity" in upd and upd["identity"] != prev_identity
+        major_transition = identity_changed or any(
+            k in status_text for k in ("退场", "斩首", "伏法", "革职", "升任", "超擢", "擢升", "停职")
+        )
+        if major_transition and cname in chars:
+            missing_deep = [
+                f for f in ("abilities_resources", "open_threads") if f not in upd
+            ]
+            if missing_deep:
+                print(
+                    f"WARN: [stale-deep-fields] 第{ch}章更新了「{cname}」的身份/重大状态，"
+                    f"但未同步刷新 {', '.join(missing_deep)}，请核查是否残留旧职或旧未结事项。",
+                    file=sys.stderr,
+                )
 
     for retired in delta.get("retired_characters") or []:
         chars.pop(retired, None)

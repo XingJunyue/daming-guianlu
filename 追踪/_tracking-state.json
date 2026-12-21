@@ -23,17 +23,18 @@
     },
     "周德海": {
       "abilities_resources": [
-        "三十年验尸经验、带箭孔老榆木验尸箱、京城三教九流与官籍孙稳婆人脉"
+        "三十年验尸经验、带箭孔老榆木验尸箱、京城三教九流与官籍孙稳婆人脉",
+        "御赐官银二十两、终身免役金帖与苏珩私赏二十两"
       ],
       "goal": "协助苏珩检验残单血渍与火漆材质",
       "identity": "大理寺资深老仵作（持朝廷免役金帖）",
       "knowledge": [
-        "已知青杏系先遭丝帕勒晕再抛井，且临死前把“内府甲字”檀木对牌藏于慈恩寺西廊送子观音龛底",
-        "已知东厂与顺天府签发海捕公文企图拿办孙稳婆灭口"
+        "慈恩寺佛后暗道三口赤金箱已起获，梁镇已菜市口伏法，八十万两盐课大案完结",
+        "于大理寺无头陈年冷案库一眼辨出苏珩起获的《景宁元年宗室袭爵勘合暨宣大九边军饷核销备查冷卷》残单沾有陈年人血"
       ],
       "location": "京城·大理寺架阁库",
       "open_threads": [
-        "在大理寺后院照应暂避风头的孙稳婆，听候苏珩调遣择机起获慈恩寺观音龛底檀木对牌"
+        "协助苏珩检验冷案库染血宣大边饷残单血渍与火漆材质，并照料苏珩起居"
       ],
       "relationships": [
         "苏珩（主官兼搭档）",
@@ -83,18 +84,18 @@
     "孙稳婆": {
       "abilities_resources": [
         "京城顺天府在册官籍女仵作身份与三十年女尸勘验实技",
+        "御赐官银二十两、终身免役金帖与苏珩私赏二十两",
         "京城官宦后宅与慈宁宫退宫老嬷嬷人脉网"
       ],
       "goal": "继续为大理寺协查女尸及内宅秘案",
       "identity": "京城官籍女仵作（持朝廷免役金帖）",
       "knowledge": [
-        "已于慈恩寺帷幔内独立验明青杏十指无伤、口鼻无泥、颈侧细丝绸勒痕及袖口九成九赤金箔焦纸",
-        "已凭慈宁宫退宫老嬷嬷查明青杏撞破佛像后墙暗道移金并藏“内府甲字”檀木对牌于西廊送子观音龛底香灰内"
+        "青杏沉冤已于乾清宫大白，梁镇菜市口伏法，朝廷颁赐官银与免役金帖护身"
       ],
       "location": "京城·西城住处",
       "name": "孙稳婆",
       "open_threads": [
-        "待御前大对质时出堂作证，指实青杏遇害征象与檀木对牌来历"
+        "留驻京城西城住处安稳度日，待苏珩查办女尸及内宅秘案时随时协查"
       ],
       "relationships": [
         "周德海：三十年老搭档",
@@ -106,16 +107,16 @@
     },
     "徐秉文": {
       "abilities_resources": [
-        "大理寺左寺丞职权"
+        "大理寺左寺丞职权（正六品，授大理寺少卿候补加俸）"
       ],
       "goal": "稳固大理寺在三法司中的话语权",
       "identity": "大理寺左寺丞（正六品，授大理寺少卿候补加俸）",
       "knowledge": [
-        "镇远侯府大案完结，苏珩另有秘差离京"
+        "两淮八十万两盐课案与东厂伪卷案大胜，苏珩已获实授协理大理寺左寺正印及三司会勘主审实权"
       ],
       "location": "京城·大理寺",
       "open_threads": [
-        "留守京城大理寺策应"
+        "在大理寺与苏珩协同主持三法司重大疑案复核"
       ],
       "relationships": [
         "苏珩（极度信重的下属兼靠山）",
@@ -128,15 +129,12 @@
     },
     "梁镇": {
       "abilities_resources": [
-        "司礼监秉笔太监兼东厂提督权柄、东厂番役与暗房伪造卷宗渠道",
-        "慈宁宫法会体面借势与内廷银作局/经厂洗银暗线"
+        "无（已革职剥袍抄家、菜市口斩首伏法退场）"
       ],
       "goal": "无（已伏法退场）",
       "identity": "原司礼监秉笔太监兼提督东厂太监（第137章菜市口斩首退场）",
       "knowledge": [
-        "已借太后法会反参令谢骁停职交牌、苏珩闭门思过七日",
-        "已借顺天府强结青杏案为失足并海捕孙稳婆（在大理寺门口被徐秉文硬扛）",
-        "误以为苏珩初八捧腰牌锦匣进宫系缴械求饶，尚不知假反目之计与西廊观音龛底檀木对牌"
+        "乾清宫对质人赃并获且早茶遭慢毒“锁喉散”封喉失声，已于菜市口伏法退场"
       ],
       "location": "已退场（京城菜市口刑场伏法）",
       "name": "梁镇",
@@ -153,18 +151,18 @@
     },
     "沈砚秋": {
       "abilities_resources": [
-        "大理寺右评事职权、户部旧档核对与文书笔迹鉴伪专长",
-        "《两淮—留都—京城盐银三地对账实册》副本与松云斋三年前内廷领料旧底账抄页"
+        "大理寺正七品右评事职权（记功升俸两级）、户部旧档核对与文书笔迹鉴伪专长",
+        "大理寺案牍与冷库卷宗总目调阅之权"
       ],
       "goal": "协助苏珩核查景宁元年冷库总目与当年经手书吏去向",
       "identity": "大理寺右评事（正七品青袍，记功升俸两级）",
       "knowledge": [
-        "已知沈秋棠鉴出青杏焦纸与赤金箔出自司礼监经厂与内廷银作局",
-        "已知东厂企图抹平青杏坠井案并盯死大理寺门外"
+        "八十万两盐课案与梁镇伪造假契案全部结清，苏珩已实授大理寺左寺协理正印与三司会勘主审实权",
+        "于大理寺无头陈年冷案库见证苏珩起获染血宗室边饷冷卷（F018），察觉此事非同小可"
       ],
       "location": "京城·大理寺架阁库",
       "open_threads": [
-        "配合苏珩稳守大理寺后方，准备于御前大对质呈递三地实账与抄页"
+        "协助苏珩核查景宁元年冷库总目缺失记录与当年经手书吏去向"
       ],
       "relationships": [
         "苏珩（并肩搭档）",
@@ -175,17 +173,17 @@
     },
     "沈秋棠": {
       "abilities_resources": [
-        "松云斋十年纸墨旧档",
-        "鉴纸辨墨眼力"
+        "松云斋百年纸墨旧档与鉴纸辨墨眼力",
+        "景宁帝亲赐“御用文房”金字御匾护身（免遭厂卫滋扰）"
       ],
       "goal": "安稳经营百年松云斋，私下继续为苏珩提供纸墨鉴伪支持",
       "identity": "京城琉璃厂御用文房松云斋掌柜（守业寡母，御匾护身）",
       "knowledge": [
-        "镇远侯府已倒、公堂未提松云斋半字，苏珩明日离京南下"
+        "以商号具结状三疵鉴破梁镇受贿假契、梁镇已伏法，松云斋获赐“御用文房”御匾护持孤儿寡母"
       ],
       "location": "京城·琉璃厂松云斋后堂",
       "open_threads": [
-        "留守京城琉璃厂"
+        "安稳经营琉璃厂松云斋，私下继续为苏珩提供纸墨鉴伪支持"
       ],
       "relationships": [
         "苏珩（互守底线的暗中盟友）",
@@ -224,16 +222,15 @@
     "谢骁": {
       "abilities_resources": [
         "正四品锦衣卫指挥佥事官职与北镇抚司理刑实权",
-        "御赐纹银百两与绯色云雁补服",
+        "御赐纹银百两与绯色虎纹补服",
         "北镇抚司直属精干校尉与京城内外情报暗桩"
       ],
       "goal": "借北镇抚司实权与苏珩互为犄角，严密追查宫墙深处黑手",
-      "identity": "正四品锦衣卫指挥佥事（专理北镇抚司刑名实务，着绯色云雁补服、佩绣春刀与象牙鱼符）",
+      "identity": "正四品锦衣卫指挥佥事（专理北镇抚司刑名实务，着绯色虎纹补服、佩绣春刀与象牙鱼符）",
       "knowledge": [
-        "已知赵廷弼供出城北慈恩寺香火库洗银暗线（F016）且诏狱内有宫里眼线泄密",
-        "已斥退东厂档头拿锦衣卫指挥佥事实缺利诱反咬苏珩之计",
-        "已知梁镇正于东厂暗房赶制伪造其受贿三万两的红印密卷",
-        "已与苏珩雪夜密定在大理寺门前合演公开“假反目”诱敌之计"
+        "两淮八十万两盐课与慈恩寺洗银案已彻清，受贿假契昭雪、梁镇已于菜市口伏法",
+        "察觉梁镇进宫前喝下的老参茶遭毒哑封口、端茶小太监灭口，深宫司礼监仍有更大黑手潜伏",
+        "尚不知苏珩刚于大理寺冷库起获染血宗室亲王蟒纹火漆宣大边饷冷卷（F018）"
       ],
       "location": "京城·大理寺",
       "open_threads": [
@@ -268,16 +265,16 @@
     },
     "赵御史": {
       "abilities_resources": [
-        "都察院职权"
+        "都察院掌道监察御史职权（正七品，言路稽查之权）"
       ],
       "goal": "在都察院持续为三法司公正勘案护航",
       "identity": "都察院掌道监察御史（正七品）",
       "knowledge": [
-        "镇远侯府抄没完毕（不知密室江南残页）"
+        "领衔十六道御史弹章助破梁镇伪卷案，两淮盐课案已彻清、梁镇伏法"
       ],
       "location": "京城·都察院",
       "open_threads": [
-        "留守京城都察院"
+        "在都察院持续为三法司公正勘案与清流言路护航"
       ],
       "relationships": [
         "苏珩（战友）",
@@ -308,17 +305,17 @@
     },
     "韩正": {
       "abilities_resources": [
-        "刑部提牢司职权",
-        "刑狱人脉"
+        "刑部清吏司员外郎职权（从五品，乾清宫论功升迁）",
+        "刑部刑狱与提牢司旧部人脉"
       ],
       "goal": "在刑部清吏司配合大理寺复核重案",
       "identity": "刑部清吏司员外郎（从五品）",
       "knowledge": [
-        "十年旧冤彻底昭雪"
+        "两淮八十万两盐课案与慈恩寺洗银案已彻清，梁镇伏法、赵廷弼下狱候斩"
       ],
       "location": "京城·刑部",
       "open_threads": [
-        "京城刑部后方策应"
+        "在刑部清吏司与大理寺、北镇抚司保持三法司协查默契"
       ],
       "relationships": [
         "周德海（十年患难老友）",
@@ -2859,7 +2856,7 @@
     },
     "101": {
       "actual": 2280,
-      "body_sha256": "c3ceba251a10b3b59c9dc4a52b9fb1ffe9cf66bd987c74d788ca45fd9b4e3c66",
+      "body_sha256": "88b207fed4e0c2dba2c76a40156701132af5c58f5f9be487fd0520b6c6b13776",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2867,15 +2864,15 @@
     },
     "102": {
       "actual": 2318,
-      "body_sha256": "efa54743496a0f75cb66f28b3189e769adccc115ea0977ccebe24bd7b8e3070f",
+      "body_sha256": "543ac2bf6c6c50ce2f374ac90ceb682d52538e03a323df185517362f6992d5e8",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "103": {
-      "actual": 2282,
-      "body_sha256": "4b2bdb24e28141a6bcd4aa1b1d496fcce785eaeab532f12accda348c6a417fb2",
+      "actual": 2310,
+      "body_sha256": "55a5bbb3fa7efbd389b36ec25de8e63e8149c979ed6e717f0489358f0081b35d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2883,7 +2880,7 @@
     },
     "104": {
       "actual": 2169,
-      "body_sha256": "30666dd38ea57e9700705f1d08fee61cc943679aaeed812df8ee30e07d77ff30",
+      "body_sha256": "26d3395808d0eed8bafbd02581108fd8b36ae2aa95a28b59c48b390061307e46",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2906,24 +2903,24 @@
       "target": 2200
     },
     "107": {
-      "actual": 2193,
-      "body_sha256": "771c57e29607079d60b2a156bab5575e159fd823e5fb54c099a9cd52ff32141b",
+      "actual": 2194,
+      "body_sha256": "dfa5fbc3999cd843c6697724f44480d9c7f425e2618733445bb3bba36baa6457",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "108": {
-      "actual": 2129,
-      "body_sha256": "0a4af40581870e9856d233d37b07ee49a35a9bfc5be38d81ccf13f362714d186",
+      "actual": 2127,
+      "body_sha256": "1c7ead055022daa700b2260a139c6947ee139ace298b7c2a71651f5cc5279d60",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "109": {
-      "actual": 2246,
-      "body_sha256": "d15ff359bff8b593d760cb9c2608c5f4db14759e67296a353dd616a17a9ffc67",
+      "actual": 2248,
+      "body_sha256": "0fa55c410909f49248e30c0d7ba04e2c9613f31287cb6c01525f324393d2cb47",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2939,7 +2936,7 @@
     },
     "110": {
       "actual": 2006,
-      "body_sha256": "7cdd62b51c0e5cc2879a563c65e769fa2817651b648e7a62560071fd89b74b13",
+      "body_sha256": "59386f7fe4755205a624e7441065c6a993f26e0491ce3bec1a7ba226c6bba868",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2962,8 +2959,8 @@
       "target": 2200
     },
     "113": {
-      "actual": 2076,
-      "body_sha256": "36506a5171e489f3f093138f119b0fc1ce85646fe2249223198cf146bfb82805",
+      "actual": 2081,
+      "body_sha256": "2bc078346018da590281facbbdcf44a600dd405eea6d8e90eb703a992a98da06",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -2986,24 +2983,24 @@
       "target": 2200
     },
     "116": {
-      "actual": 2249,
-      "body_sha256": "65f9d5f63d1710d67ee36c4542c304826f938f106c30e74603f3a83c024ec76c",
+      "actual": 2250,
+      "body_sha256": "572dc52d6a31ccb9c7bffd0f3ebf454ea6123353bfe0f35d7030b3a25b60fe1c",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "117": {
-      "actual": 2286,
-      "body_sha256": "ad32d7dbca87011a198fc0d7c5b87bee3971af8a8182765e06b46abc7ad127f7",
+      "actual": 2291,
+      "body_sha256": "83a267dcb9576f5471379475783ba8219ec9ca78979f7ee6f55755cc63ecadd0",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
       "target": 2200
     },
     "118": {
-      "actual": 2000,
-      "body_sha256": "acb22bb317922390f278a496a395d088e2206ffafbf1aca6fad57228d61d7394",
+      "actual": 2013,
+      "body_sha256": "ed8eeb3ba613c449f3aa4a3a8b03f2fd6038717ac799300513c9b9b448028334",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3035,7 +3032,7 @@
     },
     "121": {
       "actual": 2009,
-      "body_sha256": "53e541e5304b0876bbca898561c855e06de77947fdc24e55e305f09c33845f47",
+      "body_sha256": "07b46bc10604d8c5a51843fdefa930f5dd222c50d0fbb41dac0b76c283cb713e",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3050,8 +3047,8 @@
       "target": 2200
     },
     "123": {
-      "actual": 2215,
-      "body_sha256": "edab77e7bd856f78b6f57d147fd4c33b5159996e579939f3137df622dd19e7fd",
+      "actual": 2213,
+      "body_sha256": "095a7ef265a51c6e2b1b45c4d877b660a47799697357b1aed0518b2288497f6f",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3066,8 +3063,8 @@
       "target": 2200
     },
     "125": {
-      "actual": 2130,
-      "body_sha256": "944907cea20f3afc47abc4c014bd627c161e60e7305abec40ccf6094e6642afb",
+      "actual": 2114,
+      "body_sha256": "8cd076f61cea42488cd582a58ed42b3c4385c02d27635502c9d7e94a9f209a5d",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3090,8 +3087,8 @@
       "target": 2200
     },
     "128": {
-      "actual": 1934,
-      "body_sha256": "387d00064757188e90c5a1f18a713e99768a3218b5ae203b0e37e01a0674299d",
+      "actual": 1952,
+      "body_sha256": "8e90a48db51c824ec59d21a78013cc5828e48fb35e39cfe2e5f5661c6dbe7dc2",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3114,8 +3111,8 @@
       "target": 2200
     },
     "130": {
-      "actual": 1878,
-      "body_sha256": "11c6d9ec16a88f4c43befdbf52f75cb502e70f62241ce5a2a65fa53fa05046b6",
+      "actual": 1876,
+      "body_sha256": "fdb3cfda95741bbae01cc321daafe1e65c374badfef5dc6bf2017c974844881c",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3162,8 +3159,8 @@
       "target": 2200
     },
     "136": {
-      "actual": 2404,
-      "body_sha256": "4f82400d25717d090a3a6bc11dd274be608dfff8a28d9bfd72fcea490bdca420",
+      "actual": 2408,
+      "body_sha256": "4842ffa08fc01a15bfeba5c3a71c9a74111dbffe251be88b5d3478748998cd85",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3171,7 +3168,7 @@
     },
     "137": {
       "actual": 2368,
-      "body_sha256": "219798918ad8724a4e42c51c45db722e2912d34ecf9a4a57010aa8e877551f27",
+      "body_sha256": "6babae0bd9bd8c062841c016e0b1814532babe14615af2583ddef8caeeba0167",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",
@@ -3187,7 +3184,7 @@
     },
     "139": {
       "actual": 2328,
-      "body_sha256": "0f04b4db0b2b7ba4c8e4fbc4fa77c7f7d862515b7e1342e08c14388e7ee2edfb",
+      "body_sha256": "eefcd7daea3b01ebdeff67ec8970d919afdcd64c8e3b2b92f8e6db3f6d24fc63",
       "metric": "visible_chars_v1",
       "resolution": "within_user_band",
       "status": "internal_pass",

@@ -444,8 +444,13 @@ def check_handover_alignment(
                 continue
             raw_name = m_single.group(1).strip()
             body = m_single.group(2).strip()
+            if any(k in raw_name for k in ("留守线", "已退场", "人犯", "配角", "伏笔", "官职", "实存", "信物", "专精")):
+                continue
             canonical = alias_map.get(raw_name)
             if not canonical or canonical not in characters:
+                errors.append(
+                    f"[角色缺档] 写作交接.md 实时快照列出了角色「{raw_name}」，但 追踪/_tracking-state.json 中尚未建档"
+                )
                 continue
 
             # Extract location before first Chinese semicolon
@@ -554,6 +559,67 @@ def check_stale_goals_and_threads(
                 )
 
 
+def check_deep_field_consistency(
+    state: dict[str, Any],
+    errors: list[str],
+) -> None:
+    """Detect retired/demoted characters retaining active powers and identity vs abilities_resources drift."""
+    # Known promotion transitions: (new_identity_marker, stale_abilities_marker)
+    promotion_conflicts: list[tuple[str, str]] = [
+        ("员外郎", "提牢司职权"),
+        ("指挥佥事", "正五品千户"),
+        ("指挥佥事", "千户官职"),
+        ("正七品左评事", "从九品司务"),
+        ("掌道", "普通监察御史"),
+    ]
+    removed_markers = ("已退场", "斩首退场", "伏法退场", "已革职", "革职剥袍", "已伏法")
+    active_power_markers = ("权柄", "职权", "实权", "渠道", "暗线")
+    qualified_loss_markers = ("无（", "无(", "已革职", "已失去", "仅存", "剥夺")
+
+    for name, c in state.get("characters", {}).items():
+        identity = c.get("identity", "")
+        char_state = c.get("state", "")
+        abilities = c.get("abilities_resources", [])
+        knowledge = c.get("knowledge", [])
+        combined_status = f"{identity} {char_state}"
+
+        # 1. Removed/executed/dismissed characters must not retain unqualified active powers
+        if any(m in combined_status for m in removed_markers):
+            for idx, item in enumerate(abilities):
+                if any(p in item for p in active_power_markers) and not any(
+                    q in item for q in qualified_loss_markers
+                ):
+                    errors.append(
+                        f"[权柄过期] 「{name}」已革职/退场（{identity}），但 abilities_resources[{idx}] 仍保留在职权柄：「{item}」"
+                    )
+
+        # 2. Suspended characters must not simultaneously claim unrestricted active office power without note
+        if "停职" in combined_status and "复职" not in combined_status:
+            for idx, item in enumerate(abilities):
+                if "理刑实权" in item and "停职" not in item:
+                    errors.append(
+                        f"[身份冲突] 「{name}」处于停职状态（{combined_status}），但 abilities_resources[{idx}] 仍标注「{item}」"
+                    )
+
+        # 3. Promoted identity vs stale former-office abilities_resources
+        for new_marker, old_marker in promotion_conflicts:
+            if new_marker in identity:
+                for idx, item in enumerate(abilities):
+                    if old_marker in item and "旧部" not in item:
+                        errors.append(
+                            f"[职权滞后] 「{name}」身份已更新为「{identity}」，但 abilities_resources[{idx}] 仍保留旧职「{item}」"
+                        )
+
+        # 4. Stale knowledge referencing concluded first-arc departure when story is past Ch.100
+        ch = state.get("last_committed_chapter", 0)
+        if ch >= 100:
+            for idx, k_item in enumerate(knowledge):
+                if any(stale in k_item for stale in ("明日离京南下", "另有秘差离京")):
+                    errors.append(
+                        f"[认知过期] 「{name}」knowledge[{idx}] 仍停留在早期离京阶段（当前第{ch}章）：「{k_item}」"
+                    )
+
+
 def run_checks(repo_root: Path) -> list[str]:
     """Run all character snapshot freshness and consistency checks."""
     errors: list[str] = []
@@ -577,6 +643,7 @@ def run_checks(repo_root: Path) -> list[str]:
     check_mirrored_markdown(repo_root, state, errors)
     check_handover_alignment(handover_text, state, errors)
     check_stale_goals_and_threads(state, handover_text, errors)
+    check_deep_field_consistency(state, errors)
 
     # Deduplicate while preserving order
     return list(dict.fromkeys(errors))
